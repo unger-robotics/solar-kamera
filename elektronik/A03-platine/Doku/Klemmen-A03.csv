@@ -1,0 +1,9 @@
+﻿Klemme;Leitung;Funktion;Pin 1;Pin 2;Pin 3;Pin 4;Blick auf Bestückungsseite, USB oben
+J1;W6;ADXL345;3V3;GND;SDA / D4;SCL / D5;Oben von rechts nach links
+J2;Labor;Prüfquelle;+5 V / 0,60 A Limit;GND;;;Oben von rechts nach links
+J3;Labor;Prüflast;LAST_PLUS;GND;;;Oben von rechts nach links
+J4;W1 über F1 und Q1;Motorversorgung;+12 V;GND;;;Rechts von unten nach oben
+J5;W2;Motor;OUT1;OUT2;;;Rechts von unten nach oben
+J6;W3;S3 obere Endlage;D0;IN1;D9;GND;Unten von links nach rechts. Öffner 1–2 und 3–4.
+J7;W4;S4 untere Endlage;D1;IN2;D10;GND;Unten von links nach rechts. Öffner 1–2 und 3–4.
+J8;W5;Taster S1 und S2;S1 steiler;S2 flacher;GND;;Unten von links nach rechts. Schließer 1–3 und 2–3.

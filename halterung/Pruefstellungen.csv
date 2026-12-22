@@ -1,0 +1,16 @@
+﻿Variante;Winkel_grad;Rastradius_mm;Abstand_AB_mm;Nutzung;Geometrische_Ueberschneidungen
+V1;30;100;;Arbeitsbereich;0
+V1;50;100;;Arbeitsbereich;0
+V1;55;70;;Arbeitsbereich;0
+V1;70;100;;Arbeitsbereich;0
+V3;27;;172,58;Freiraumprüfung;0
+V3;30;;175,34;Arbeitsbereich;0
+V3;35;;180,40;Arbeitsbereich;0
+V3;40;;185,97;Arbeitsbereich;0
+V3;45;;191,96;Arbeitsbereich;0
+V3;50;;198,29;Arbeitsbereich;0
+V3;55;;204,88;Arbeitsbereich;0
+V3;60;;211,66;Arbeitsbereich;0
+V3;65;;218,57;Arbeitsbereich;0
+V3;70;;225,54;Arbeitsbereich;0
+V3;73;;229,72;Freiraumprüfung;0

@@ -1,0 +1,38 @@
+﻿Stufe;Menge;Teil;Auslegung für den Tischversuch;Entscheidung vor Beschaffung;Quelle
+V1;1;Grundplatte;Bei V3 Platz für 240 mm Achsabstand plus Gelenke;Breite und Freigang am Modell ermitteln;03 und 07
+V1;1;Panelträger;Parallel zu beiden Schwenkarmen;Halterabstand am Panel messen;03
+V1;2;Feste Wange;159 × 162 × 12 mm Multiplex, Schablone A03;Passprobe ohne Außenlast;04
+V1;2;Schwenkarm;150 × 40 × 12 mm Multiplex;Lochmitten 70 und 100 mm ab Achse;04
+V1;1 Satz;Drehachse mit zwei Lagern;Welle mit Distanzhülsen und axialer Sicherung;Achsbohrung zum Lager auswählen;03
+V1;2;Rastschraube M6;Durchgang Ø 6,5 mm;Länge am Schichtaufbau festlegen;04
+V1;4;Scheibe für M6;Breite Auflage;Für beide Seiten jeder Rastschraube;03
+V1;2;Gesicherte Mutter M6;Lösbare Sicherung;Wiederverwendbarkeit prüfen;03
+V1;1 Satz;Halterwinkel und Befestiger;Grundplatte, Wangen und Träger;Originalhalter nutzen und Modul nicht anbohren;03
+V1;1 Satz;Kabelhalter und Zugentlastung;Bewegungsreserve für gesamten Winkelbereich;Stecker freihalten;03
+V1;1 Satz;Mess- und Anreißwerkzeug;Neigungsmesser, Winkel, Stahllineal, Kompass, Zirkel;Kontrollstrecke 100 mm prüfen;02 und 04
+V1;1 Satz;Werkzeug für Zuschnitt;Gerade Leiste, zwei Zwingen, Bohrer Ø 6,5 mm, passender Achsbohrer;Sägeblatt erst nach Ablesen Bosch-Modell;Q19 und Q20
+V2;1;Seeed XIAO ESP32-S3;Standardversion, 3,3-V-Logik, USB-Datenkabel;Bestand prüfen, ab V3 weiterverwenden;Q10
+V2;1;ADXL345-Modul;I²C bei 3,3 V, z. B. Adafruit 1231;Passende Montage und Achsen prüfen;Q11 und Q12
+V2;1;INA226-Modul;I²C bei 3,3 V, getrennte Messanschlüsse;Vorhandenen Shunt prüfen;Q13
+V2;1;Messwiderstand;20 mΩ, 1 %, z. B. 1 W, möglichst Kelvinanschlüsse;Bei passendem bestücktem Modul bereits enthalten;05
+V2;1;Leistungswiderstand;10 Ω, 10 W, vorzugsweise 1 %;Ggf. Kühlfläche nach Datenblatt;06
+V2;1 Satz;Labornetzteil und Multimeter;5,00 V, 0,60 A Strombegrenzung für den Ersttest;PeakTech P 6222 und Fluke 175 ggf. vorhanden;06
+V2;1 Satz;Leitungen, Klemmen und Platine;Kurzer Sensorbus, sichere Lastanschlüsse;Pull-ups und gemeinsame Masse prüfen;05
+V2;optional 1;Messadapter für das konkrete Panel;Erst nach Prüfung von Stecksystem, Belegung und Dichtung;Ohne bestätigte Eignung entfallen lassen;Q3
+V3;1;Linearaktor mit integrierten Hubendschaltern;Beispiel GF01-120510-1-66, 12 V, 100 mm Hub, Pololu 4463;Erst Last, Freiraum und Gelenke prüfen;Q14
+V3;2 Sätze;Gelenkböcke, Bolzen und Sicherungen;Antriebsaugen Ø 4,25 mm laut Anbieter;Punkt B separat mittig montieren;Q14
+V3;1;Motortreiber;DRV8876 auf Pololu 4036;PMODE fest an 3,3 V;Q15
+V3;1;12-V-Gleichspannungsquelle;Für Einzelversuch regelbar und strombegrenzt;Anlaufstrom und Spannungsreserve prüfen;Q14
+V3;1 Satz;DC-Sicherung, Halter, Trennschalter und Leitungen;Auf Versorgung, Leitungsquerschnitt und Anlaufstrom abstimmen;Vor dem ersten Motorlauf montieren;08
+V3;1 Satz;Pufferung und Entstörung;Geeigneter Stützkondensator nahe VIN und GND;Nach Treiber- und Versorgungsdaten auslegen;Q15 und Q18
+V3;2;Endschalter mit je zwei getrennten Öffnern;Für kleine Logikströme, alternativ vier Einzelschalter;Je Endlage Richtungssperre und Rückmeldung;08
+V3;2;Mechanischer Anschlag;Hinter jeweiligem Schaltpunkt vor der Kollision;Nachlauf berücksichtigen;08
+V3;2;Taster, Schließer;Steiler und flacher;Nur bei genau einem gedrückten Taster fahren;08
+V3;6;Widerstand 10 kΩ;IN1, IN2, SLEEP nach GND sowie FAULT, D9, D10 nach 3,3 V;Direkt an den jeweiligen Eingängen;08
+V3;2;Widerstand 22 kΩ;Pull-ups der Taster;Nach 3,3 V;Bauleitfaden
+V3;2;Widerstand 2,2 kΩ;Serienwiderstand je Taster;D6 und D7 für Taster reservieren;Bauleitfaden
+V3;1 Satz;Abdeckungen, Gehäuse, Klemmen und Zugentlastungen;Bewegte Teile und Elektronik sichern;Vor Motorbetrieb anbringen;Q18
+V4;optional 1;Gepufferte Echtzeituhr;Bei fehlender WLAN-Zeit, I²C bei 3,3 V;Zeit nach Neustart validieren;09
+V4;1 Satz;Energieerfassung für Eigenbedarf;12-V-Zweig und USB synchron oder gemeinsame Quelle;Kurze Impulse erfassen, Messbereich prüfen;10
+V4;optional 1;Zweites identisches Panel mit eigenem Messkanal;Feste Referenz bei 55° oder saisonaler Rastung;Gleiche Vergleichslast verwenden;10
+V4;1;Rechenmodell am PC;Python 3.9 oder neuer;Sonnenstand.py, kein Firmware-Upload;Q16 und Q17

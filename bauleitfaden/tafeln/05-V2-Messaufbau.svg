@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Neigung und elektrische Leistung erfassen</title><desc id="desc">An welcher Stelle misst der INA226, und welche Leitungen führen zum ESP32-S3? Technische Lerntafel 5 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V2 • ELEKTRONIK    /    05 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Neigung und elektrische Leistung erfassen</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">An welcher Stelle misst der INA226, und welche Leitungen führen zum ESP32-S3?</text>
+<rect x="30" y="170" width="1132" height="538" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1141" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Laboraufbau ohne Kamera</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Strompfad für die Erprobung</text>
+<rect x="49" y="246" width="1094" height="443" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<rect x="76" y="318" width="215" height="250" rx="14" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<text x="172" y="370" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">Labornetzteil</text>
+<rect x="94" y="385" width="177" height="70" rx="12" fill="#09264D" stroke="none" stroke-width="0"/>
+<text x="182" y="432" fill="#93FAE1" font-size="34" font-weight="700" text-anchor="middle">5,00 V</text>
+<text x="181" y="493" fill="#175582" font-size="23" font-weight="700" text-anchor="middle">Limit 0,60 A</text>
+<circle cx="290" cy="344" r="10" fill="#D31536" stroke="none" stroke-width="0"/>
+<circle cx="290" cy="533" r="10" fill="#09264D" stroke="none" stroke-width="0"/>
+<text x="268" y="347" fill="#D31536" font-size="28" font-weight="700" text-anchor="middle">+</text>
+<text x="260" y="542" fill="#09264D" font-size="28" font-weight="700" text-anchor="middle">−</text>
+<rect x="377" y="280" width="487" height="252" rx="13" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<text x="621" y="313" fill="#09264D" font-size="23" font-weight="700" text-anchor="middle">20 mΩ Messwiderstand</text>
+<path d="M300,344 L547,344" stroke="#D31536" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="547" y="331" width="146" height="26" rx="1" fill="#FFF1C6" stroke="#09264D" stroke-width="3"/>
+<path d="M693,344 L1021,344" stroke="#D31536" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M883,344 L934.4,344" stroke="#D31536" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M947,344 931.034,352.312 931.034,335.688 Z" fill="#D31536" stroke="#D31536" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1021,344 L1021,394" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="1002" y="394" width="38" height="92" rx="1" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<path d="M1021,486 L1021,570" stroke="#09264D" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M 290,533 H 320 V 570 H 1021" fill="none" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="984" y="431" fill="#09264D" font-size="25" font-weight="700" text-anchor="end">10 Ω</text>
+<text x="984" y="466" fill="#09264D" font-size="23" font-weight="400" text-anchor="end">10 W</text>
+<path d="M524,344 L524,417" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="524" cy="344" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="490" y="377" width="68" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="524" y="398" fill="#175582" font-size="20" font-weight="700" text-anchor="middle">IN+</text>
+<path d="M717,344 L717,417" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="717" cy="344" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="683" y="377" width="68" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="717" y="398" fill="#175582" font-size="20" font-weight="700" text-anchor="middle">IN−</text>
+<path d="M800,344 L800,417" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="800" cy="344" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="766" y="377" width="68" height="26" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="800" y="398" fill="#175582" font-size="20" font-weight="700" text-anchor="middle">VBUS</text>
+<rect x="455" y="417" width="386" height="87" rx="12" fill="#D9F3EE" stroke="#076D75" stroke-width="2"/>
+<text x="645" y="455" fill="#09264D" font-size="28" font-weight="700" text-anchor="middle">INA226</text>
+<text x="645" y="487" fill="#09264D" font-size="21" font-weight="400" text-anchor="middle">Spannungs- und Stromsensor</text>
+<path d="M653,504 L653,570" stroke="#09264D" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="653" cy="570" r="6" fill="#09264D" stroke="none" stroke-width="0"/>
+<text x="671" y="557" fill="#09264D" font-size="19" font-weight="700" text-anchor="start">GND</text>
+<text x="102" y="620" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">Strom I = (U an IN+ − U an IN−) / 0,020 Ω</text>
+<text x="102" y="659" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Lastspannung U = VBUS gegen GND. Die Plusleitung führt über den Shunt.</text>
+<rect x="1186" y="170" width="704" height="538" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1224" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1224" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q11–12</text>
+<text x="1266" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Neigung aus der Schwerkraft</text>
+<path d="M1162,207 L1186,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1186" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1205" y="246" width="665" height="260" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<g transform="translate(1327 472) rotate(-40)">
+<rect x="0" y="-8.5" width="250" height="17" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-22.95" width="241" height="13.77" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M33.778,-22.1 L33.778,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M60.556,-22.1 L60.556,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M87.333,-22.1 L87.333,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M114.111,-22.1 L114.111,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M140.889,-22.1 L140.889,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M167.667,-22.1 L167.667,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M194.444,-22.1 L194.444,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M221.222,-22.1 L221.222,-9.86" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="1327" cy="472" r="11.9" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="1327" cy="472" r="5.1" fill="#175582" stroke="none" stroke-width="0"/>
+<path d="M1327,472 L1662,472" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M1404,472 A77 77 0 0 0 1385.985,422.505" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1427" y="457" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">β</text>
+<g transform="translate(1435 381) rotate(-40)">
+<rect x="-41" y="-41" width="82" height="39" rx="4" fill="#1A678B" stroke="#09264D" stroke-width="3"/>
+<rect x="-11" y="-37" width="22" height="25" rx="2" fill="#09264D" stroke="none" stroke-width="0"/>
+</g>
+<path d="M1420,365 L1519.97,280.766" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1528,274 1522.289,287.87 1513.362,277.276 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1535" y="283" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">+X</text>
+<path d="M1420,365 L1359.742,293.05" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1353,285 1366.853,290.753 1356.232,299.648 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1311" y="280" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">+Z</text>
+<text x="1690" y="351" fill="#09264D" font-size="27" font-weight="700" text-anchor="middle">ADXL345</text>
+<text x="1690" y="385" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">3-Achsen-Sensor</text>
+<text x="1690" y="417" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">am Panelträger</text>
+<text x="1538" y="553" fill="#175582" font-size="30" font-weight="700" text-anchor="middle">β = atan2(aX, aZ) · 180 / π</text>
+<text x="1217" y="598" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">X zeigt am Träger bergauf, Z senkrecht zur aktiven Fläche</text>
+<text x="1217" y="629" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">nach außen. Im Stillstand waagerecht prüfen und den</text>
+<text x="1217" y="660" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Nullfehler abziehen.</text>
+<rect x="30" y="730" width="1860" height="286" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="768" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="777" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="1869" y="776" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q10–13</text>
+<text x="110" y="778" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">I²C verbindet den XIAO ESP32-S3 mit beiden Sensoren</text>
+<g transform="translate(144 902) scale(0.91)">
+<rect x="-66" y="-79" width="132" height="158" rx="13" fill="#136474" stroke="#09264D" stroke-width="4"/>
+<circle cx="-56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-28" y="-87" width="56" height="35" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="-19" y="-87" width="38" height="10" rx="4" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-42" y="-23" width="84" height="86" rx="3" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<text x="0" y="11" fill="#09264D" font-size="21" font-weight="700" text-anchor="middle">XIAO</text>
+<text x="0" y="39" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">S3</text>
+<rect x="-39" y="-49" width="20" height="16" rx="3" fill="#FFFFFF" stroke="#09264D" stroke-width="1"/>
+<rect x="19" y="-49" width="20" height="16" rx="3" fill="#FFFFFF" stroke="#09264D" stroke-width="1"/>
+</g>
+<g transform="translate(421 903) scale(0.87)">
+<rect x="-66" y="-79" width="132" height="158" rx="13" fill="#195E9B" stroke="#09264D" stroke-width="4"/>
+<circle cx="-56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-26" y="-25" width="52" height="52" rx="3" fill="#172D49" stroke="#B3CDE3" stroke-width="2"/>
+<circle cx="-16" cy="-15" r="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-27,-18 L-34,-18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,-9 L-34,-9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,0 L-34,0" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,9 L-34,9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,18 L-34,18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,-18 L34,-18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,-9 L34,-9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,0 L34,0" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,9 L34,9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,18 L34,18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="0" y="58" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="middle">ADXL345</text>
+</g>
+<g transform="translate(722 903) scale(0.87)">
+<rect x="-66" y="-79" width="132" height="158" rx="13" fill="#195E9B" stroke="#09264D" stroke-width="4"/>
+<circle cx="-56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-26" y="-25" width="52" height="52" rx="3" fill="#172D49" stroke="#B3CDE3" stroke-width="2"/>
+<circle cx="-16" cy="-15" r="3" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-27,-18 L-34,-18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,-9 L-34,-9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,0 L-34,0" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,9 L-34,9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-27,18 L-34,18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,-18 L34,-18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,-9 L34,-9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,0 L34,0" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,9 L34,9" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M27,18 L34,18" stroke="#C6DEEC" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="0" y="58" fill="#FFFFFF" font-size="18" font-weight="700" text-anchor="middle">INA226</text>
+</g>
+<path d="M208,868 L358,868" stroke="#076D75" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M484,868 L661,868" stroke="#076D75" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M208,890 L358,890" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M484,890 L661,890" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M208,912 L358,912" stroke="#D31536" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M484,912 L661,912" stroke="#D31536" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M208,934 L358,934" stroke="#09264D" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M484,934 L661,934" stroke="#09264D" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="419" y="1000" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">0x53</text>
+<text x="722" y="1000" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">0x40</text>
+<text x="834" y="842" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">D4 / GPIO5 → SDA (Daten)      D5 / GPIO6 → SCL (Takt)</text>
+<text x="834" y="887" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">3,3 V an beide Sensormodule. Alle Masseleitungen verbinden.</text>
+<text x="834" y="933" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Pull-ups nur nach 3,3 V. Adressen mit einem I²C-Scan prüfen.</text>
+<text x="834" y="977" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">INA226 mit A0 und A1 an GND. Den bestückten Shuntwert prüfen.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q10–13 Seeed, Analog Devices, Adafruit und Texas Instruments  ·  Verdrahtungsprinzip mit 20-mΩ-Shunt  ·  GND = gemeinsame Masse.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Entwurf für den Tischversuch   ·   22.12.2026</text>
+</g>
+</svg>

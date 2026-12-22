@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Wie bewegt sich das Panel sicher zum Sollwinkel?</title><desc id="desc">Steuerungsentwurf für V3 und V4   •   Winkel zur Waagerechten   •   Betriebsbereich 30° bis 70° Technische Lerntafel 3 von 3. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    AUSSENANLAGE A02 • FUNKTIONSPLAN    /    03 von 3</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Wie bewegt sich das Panel sicher zum Sollwinkel?</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Steuerungsentwurf für V3 und V4   •   Winkel zur Waagerechten   •   Betriebsbereich 30° bis 70°</text>
+<rect x="43" y="173" width="1834" height="466" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="65" y="195" width="406" height="161" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="87" y="234" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">V3  ·  Handbetrieb</text>
+<text x="87" y="274" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">S1 oder S2 gedrückt halten.</text>
+<text x="87" y="305" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Loslassen oder beide Taster</text>
+<text x="87" y="336" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">beenden die Bewegung.</text>
+<rect x="65" y="377" width="406" height="209" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="87" y="416" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">V4  ·  Automatik</text>
+<text x="87" y="456" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Ort und UTC-Zeit prüfen.</text>
+<text x="87" y="487" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Sonnenstand alle 15 min neu</text>
+<text x="87" y="518" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">berechnen. Bei Sonnenhöhe</text>
+<text x="87" y="549" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">unter 10° keine Fahrt.</text>
+<rect x="548" y="228" width="372" height="222" rx="12" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="570" y="267" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Befehl auswählen</text>
+<text x="570" y="307" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Eine Betriebsart wählen.</text>
+<text x="570" y="338" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">V4 startet ab 3° Differenz.</text>
+<text x="570" y="369" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Bei maximal 1° Restfehler</text>
+<text x="570" y="400" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">stoppen. V3 und V4 bleiben</text>
+<text x="570" y="431" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">auf 30° bis 70° begrenzt.</text>
+<rect x="996" y="228" width="397" height="222" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1018" y="267" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">Fahrt freigeben</text>
+<text x="1018" y="307" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Winkel und Kontakte prüfen.</text>
+<text x="1018" y="338" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">FAULT muss HIGH sein.</text>
+<text x="1018" y="369" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">SLEEP erst danach aktivieren.</text>
+<text x="1018" y="400" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Nur eine Richtung anfordern.</text>
+<text x="1018" y="431" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Laufzeit und Fortschritt prüfen.</text>
+<rect x="1469" y="228" width="383" height="222" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1491" y="267" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">M1  ·  Verstellen</text>
+<text x="1491" y="307" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">A2 steuert den Antrieb an.</text>
+<text x="1491" y="338" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">V4 fährt in kurzen Impulsen.</text>
+<text x="1491" y="369" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Anhalten, ausschwingen lassen</text>
+<text x="1491" y="400" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">und den Istwinkel erneut</text>
+<text x="1491" y="431" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">am Träger messen.</text>
+<path d="M471,268 L509,268" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M509,268 L509,296" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M509,296 L536.8,296" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M548,296 533.808,303.388 533.808,288.612 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M471,478 L509,478" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M509,478 L509,382" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M509,382 L536.8,382" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M548,382 533.808,389.388 533.808,374.612 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M920,339 L984.8,339" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M996,339 981.808,346.388 981.808,331.612 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1393,339 L1457.8,339" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1469,339 1454.808,346.388 1454.808,331.612 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="995" y="505" width="398" height="80" rx="12" fill="#F2FAFF" stroke="#175582" stroke-width="2"/>
+<text x="1194" y="538" fill="#175582" font-size="25" font-weight="700" text-anchor="middle">ADXL345  ·  Istwinkel</text>
+<text x="1194" y="566" fill="#175582" font-size="21" font-weight="400" text-anchor="middle">Rückmeldung über W6 und J1</text>
+<path d="M1660,450 L1660,545" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1660,545 L1404.2,545" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1393,545 1407.192,537.612 1407.192,552.388 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M995,545 L730,545" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M730,545 L730,461.2" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M730,450 737.388,464.192 722.612,464.192 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="855" y="527" fill="#175582" font-size="21" font-weight="700" text-anchor="middle">Winkelvergleich</text>
+<text x="960" y="618" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">Die Überwachung der Bewegung läuft fortlaufend. Die 15 Minuten gelten nur für die Berechnung des Sonnenstands.</text>
+<rect x="43" y="662" width="862" height="350" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="81" cy="700" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="81" y="709" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="884" y="708" fill="#175582" font-size="20" font-weight="700" text-anchor="end">A03</text>
+<text x="123" y="710" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Elektrische Richtungssperre</text>
+<rect x="63" y="740" width="102" height="46" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="115.5" y="771.32" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">D0 / D1</text>
+<rect x="168" y="740" width="203" height="46" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="271" y="771.32" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">Kontakt</text>
+<rect x="374" y="740" width="211" height="46" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="481" y="771.32" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">IN1 / IN2</text>
+<rect x="588" y="740" width="294" height="46" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="736.5" y="771.32" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">Wirkung bei Freigabe</text>
+<rect x="63" y="789" width="102" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="115.5" y="820.32" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">1 / 0</text>
+<rect x="168" y="789" width="203" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="271" y="820.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">S3 zu</text>
+<rect x="374" y="789" width="211" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="481" y="820.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">1 / 0</text>
+<rect x="588" y="789" width="294" height="46" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="736.5" y="820.32" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">steiler</text>
+<rect x="63" y="838" width="102" height="46" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="115.5" y="869.32" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">0 / 1</text>
+<rect x="168" y="838" width="203" height="46" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="271" y="869.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">S4 zu</text>
+<rect x="374" y="838" width="211" height="46" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="481" y="869.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">0 / 1</text>
+<rect x="588" y="838" width="294" height="46" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="736.5" y="869.32" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">flacher</text>
+<rect x="63" y="887" width="102" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="115.5" y="918.32" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">0 / 0</text>
+<rect x="168" y="887" width="203" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="271" y="918.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">beliebig</text>
+<rect x="374" y="887" width="211" height="46" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="481" y="918.32" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">0 / 0</text>
+<rect x="588" y="887" width="294" height="46" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="736.5" y="918.32" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">freier Auslauf</text>
+<text x="66" y="964" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">Öffnet S3 oder S4, zieht R8 bzw. R9 den zugehörigen Eingang auf LOW. Den</text>
+<text x="66" y="992" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">Drehsinn vor dem Ankuppeln prüfen.</text>
+<rect x="927" y="662" width="950" height="350" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="965" cy="700" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="965" y="709" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1856" y="708" fill="#175582" font-size="20" font-weight="700" text-anchor="end">V3 und V4</text>
+<text x="1007" y="710" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Fehler stoppen die Bewegung</text>
+<rect x="949" y="735" width="905" height="79" rx="10" fill="#FCE4E7" stroke="none" stroke-width="0"/>
+<text x="967" y="782" fill="#7B2444" font-size="23" font-weight="700" text-anchor="start">Erkennen</text>
+<text x="1144" y="769" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">D9 oder D10 HIGH, FAULT LOW, Sensorfehler, Zeitüberschreitung</text>
+<text x="1144" y="797" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">oder fehlender Fortschritt.</text>
+<rect x="949" y="822" width="905" height="79" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="967" y="869" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Abschalten</text>
+<text x="1144" y="856" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">D0, D1 und D3 auf LOW setzen. Die Last mechanisch sichern. Vor</text>
+<text x="1144" y="884" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">Eingriffen Q0 trennen und Spannungsfreiheit prüfen.</text>
+<rect x="949" y="909" width="905" height="79" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="967" y="956" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">Neustart</text>
+<text x="1144" y="943" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">Ursache beheben, Fehler bewusst quittieren und eine neue Freigabe</text>
+<text x="1144" y="971" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">erteilen. Kein automatischer Wiederanlauf.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Funktionsvorgabe für die spätere Software. Betriebsartenwahl und Quittierung sind noch zu realisieren. Die Funktion ersetzt keinen mechanischen Schutz.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Funktionsplan A02   ·   22.12.2026</text>
+</g>
+</svg>

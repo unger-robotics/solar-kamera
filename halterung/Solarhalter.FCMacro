@@ -1,0 +1,218 @@
+# -*- coding: utf-8 -*-
+"""Solarhalter • FreeCAD 1.0 • Geometrie in mm.
+Im Makroeditor ausführen. Erzeugt zwei neue Dokumente ohne bestehende zu ändern.
+Die drei Panelmaße beschreiben nur die Außenhülle. Die Farben teilen die Baugruppen auf.
+"""
+import os, math
+import FreeCAD as App, Part, FreeCADGui as Gui
+from math import sin, cos, radians, pi
+V=App.Vector
+X,Y,Z=V(1,0,0),V(0,1,0),V(0,0,1)
+# Hüllmaße vor dem Zuschnitt am realen Modul prüfen.
+PW, PH, PT = 173.9, 163.9, 17.3
+if not (110<PW<=210 and 110<PH<=185 and 10<=PT<=32):
+    raise ValueError("Bei anderen Abmessungen auch den Träger und die Abstände neu auslegen.")
+colors={'base':'B2C7D1','edge':'7C95A2','bracket':'087C82','arm':'DF9C3F',
+        'joint':'F4B245','pin':'BFCED9','dark':'22394B','line':'8DCBE2',
+        'pv':'102E54','solar':'194E79','tube':'168994','seal':'0F3447','ivory':'E4EDF2',
+        'grip':'C34D28','slot':'303F50','soft':'344F62'}
+def col(n):
+    v=colors[n]
+    return tuple(int(v[i:i+2],16)/255 for i in (0,2,4))
+def box(x,y,z,w,d,h):
+    return Part.makeBox(w,d,h,V(x,y,z))
+def cyl(x,y,z,r,h,axis=X):
+    return Part.makeCylinder(r,h,V(x,y,z),axis)
+def soft(s,r,axis):
+    return s.makeFillet(r,[e for e in s.Edges if abs(e.tangentAt(0).dot(axis))>0.999])
+def ring(x,y,z,r,ri,length,axis=X):
+    return cyl(x,y,z,r,length,axis).cut(Part.makeCylinder(ri,length+2,V(x,y,z)-axis,axis))
+def hexpart(x,y,z,r,h,n=6):
+    pts=[V(x,y+r*cos(2*pi*i/n),z+r*sin(2*pi*i/n)) for i in range(n)]
+    return Part.Face(Part.makePolygon(pts+[pts[0]])).extrude(X*h)
+def yz(a,b,r,deg):
+    return V(a,r*cos(radians(deg)),b+r*sin(radians(deg)))
+def cheek(x):
+    p=[V(x,-25,15),V(x,134,15),V(x,134,68),yz(x,57,120,14)]
+    q=yz(x,57,120,99)
+    edges=[Part.makeLine(a,b) for a,b in zip(p,p[1:])]
+    edges+=[Part.Arc(p[-1],yz(x,57,120,57),q).toShape(),Part.makeLine(q,V(x,-25,148)),Part.makeLine(V(x,-25,148),p[0])]
+    s=Part.Face(Part.Wire(edges)).extrude(12*X)
+    s=s.cut(cyl(x-1,0,57,4.25,14))
+    for beta,r in [(30,100),(50,100),(55,70),(70,100)]:
+        a=yz(x-1,57,r,beta)
+        s=s.cut(Part.makeCylinder(3.25,14,a,X))
+    # Sichtfenster außerhalb der Rastkreise
+    s=s.cut(soft(box(x-1,24,80,14,63,18),7,X))
+    for y in [10,107]:
+        s=s.cut(cyl(x+6,y,14,2.1,26,Z))
+    return s
+def grip(x,y,z):
+    s=cyl(x,y,z,11,12)
+    for i in range(6):
+        a=i*pi/3
+        s=s.cut(cyl(x-1,y+12.6*cos(a),z+12.6*sin(a),3.7,14))
+    return s
+def pair(left,s):
+    return s if not left else s.mirror(V(),X)
+def build(motor=False):
+    key="V3" if motor else "V1"
+    d=App.newDocument("Solarhalter_"+key)
+    d.Label="Solarhalter "+key+(" • Linearantrieb" if motor else " • Rastung")
+    d.License="CERN Open Hardware Licence strongly-reciprocal"
+    d.LicenseURL="https://cern-ohl.web.cern.ch/"
+    cfg=d.addObject("App::VarSet","Settings")
+    cfg.Label="00 • Einstellung"
+    def prop(typ,name,value,note,gr="01 Stellung"):
+        cfg.addProperty("App::Property"+typ,name,gr,note)
+        if isinstance(value,str):
+            cfg.setExpression(name,value)
+            cfg.setEditorMode(name,1)
+        else:setattr(cfg,name,value)
+    prop("Angle","Neigung",50.0,"V3 von 30 bis 70 Grad" if motor else "V1 nur 30, 50, 55 oder 70 Grad einstellen")
+    if motor:
+        prop("Angle","Phi","atan((80 * sin(Neigung)) / (240 - 80 * cos(Neigung)))","Aktorneigung")
+        prop("Length","Gelenkabstand","sqrt(64000 - 38400 * cos(Neigung)) * 1 mm","A bis B")
+        prop("Length","Auszug","Gelenkabstand - 157 mm","Abstand zum hubseitigen Minimum")
+    else:
+        prop("Length","Rastradius","Neigung == 55 deg ? 70 mm : 100 mm","Wirksamer Lochkreis")
+    for nm,num in [('Panelbreite',PW),('Panelhoehe',PH),('Paneldicke',PT)]:
+        prop('Length',nm,num,'Hüllmaß, Eingabe im Makro','02 Referenz')
+        cfg.setEditorMode(nm,1)
+    cfg.addProperty('App::PropertyString','Hinweis','02 Referenz')
+    cfg.Hinweis="Tischversuch • Panelaufnahme, Endschalter und Anschläge real festlegen."
+    cfg.setEditorMode('Hinweis',1)
+    def group(name,label,b=(0,0,0),angle=None):
+        g=d.addObject('App::Part',name)
+        g.Label=label
+        if angle:
+            g.Placement=App.Placement(V(*b),App.Rotation(X,45))
+            g.setExpression("Placement.Rotation.Angle",angle)
+        else:g.Placement=App.Placement(V(*b),App.Rotation())
+        return g
+    fixed=group('Fixed','01 • Grundplatte und Wangen')
+    moving=group('Rocker','02 • Träger und Solarpanel',(0,0,57),'Settings.Neigung')
+    def item(g,name,label,s,tone):
+        if not s.isValid() or s.Volume<0.00001: raise RuntimeError(label)
+        o=d.addObject("Part::Feature",name)
+        g.addObject(o)
+        o.Label=label
+        o.Shape=s
+        o.addProperty('App::PropertyString','Finish','Darstellung')
+        o.Finish=tone
+        o.setEditorMode('Finish',1)
+        o.ViewObject.ShapeColor=col(tone)
+        o.ViewObject.LineColor=tuple(max(.02,u*.45) for u in col(tone))
+        o.ViewObject.LineWidth=1.0
+        o.ViewObject.Deviation=.13
+        o.ViewObject.AngularDeflection=8.0
+        o.ViewObject.DisplayMode='Flat Lines'
+        return o
+    base=soft(box(-154,-48,0,308,326,15),10,Z)
+    for k in (-1,1):
+        for y in (-32,262):
+            base=base.cut(cyl(k*138,y,-1,4.5,17,Z))
+        for y in (10,107):
+            base=base.cut(cyl(k*124,y,-1,2.75,17,Z))
+            base=base.cut(cyl(k*124,y,-1,5,6,Z))
+    if motor:
+        for xx in (-11,11):
+            for yy in (224,256):
+                base=base.cut(cyl(xx,yy,-1,2.25,17,Z))
+    item(fixed,'Base','Grundplatte 308 × 326 × 15',base,'base')
+    for xfoot in (-114,114):
+        for yfoot in (-31,260):
+            item(fixed,'Foot','Standfuß • Ø 20 × 8',cyl(xfoot,yfoot,-8,10,8,Z),'slot')
+    item(fixed,'Shaft','Welle Ø 8',cyl(-132,0,57,4,264),'pin')
+    for lf in [False,True]:
+        tag='West' if lf else 'Ost'
+        def lr(g,n,lab,s,c):return item(g,n+tag,lab+' • '+tag,pair(lf,s),c)
+        lr(fixed,'Cheek','Wange 12 mm',cheek(118),'bracket')
+        lr(fixed,'Bushing','Distanzhülse 6 mm',ring(112,0,57,9,4.1,6),'pin')
+        lr(fixed,'Cap','Achsscheibe',ring(130,0,57,11.5,4.1,2),'pin')
+        lr(fixed,'AxleHead','Achskopf',hexpart(132,0,57,7,5),'dark')
+        for y in (10,107):
+            lr(fixed,'MountScrew','Befestiger, vereinfacht',cyl(124,y,5,2,32,Z).fuse(cyl(124,y,1,4.5,4,Z)),'pin')
+        a=soft(box(100,-25,-20,12,150,40),9,X)
+        for t,r in [(0,4.25),(70,3.25),(100,3.25)]:
+            a=a.cut(cyl(99,t,0,r,14))
+        for yy in (19,115):
+            a=a.cut(cyl(106,yy,7,1.8,14,Z))
+            screw=cyl(106,yy,9,1.7,16,Z).fuse(cyl(106,yy,25,3.5,4,Z))
+            lr(moving,'CarrierScrew','Trägerbefestigung • vereinfacht',screw,'dark')
+        lr(moving,'Arm','Schwenkarm 150 × 40 × 12',a,'arm')
+    carrier=soft(box(-112,-12,20,224,175,9),5,Z)
+    for k in (-1,1):
+        for yy in (19,115):
+            carrier=carrier.cut(cyl(106*k,yy,19,2.25,11,Z)).cut(cyl(106*k,yy,25,3.8,6,Z))
+        if motor:
+            carrier=carrier.cut(cyl(7*k,80,19,1.65,11,Z)).cut(cyl(7*k,80,26,3.05,5,Z))
+            item(moving,'EarFixB','Befestiger B • vereinfacht',cyl(7*k,80,10,1.4,16,Z).fuse(cyl(7*k,80,26,2.7,3,Z)),'dark')
+    item(moving,'Carrier','Träger 224 × 175 × 9',carrier,'edge')
+    for x in (-65,65):
+        item(moving,'Seat','Auflage als Platzhalter',box(x-8,6,29,16,131,5),'dark')
+    y0=(151-PH)/2
+    frame=soft(box(-PW/2,y0,34,PW,PH,PT),6,Z)
+    frame=frame.cut(soft(box(-PW/2+6,y0+6,34+PT-1.6,PW-12,PH-12,2),3,Z))
+    item(moving,'PVframe','IMOU • Modulhülle 5 W',frame,'ivory')
+    item(moving,'PVback','Zellbett, symbolisch',soft(box(-PW/2+6.05,y0+6.05,34+PT-1.6,PW-12.1,PH-12.1,.7),2.95,Z),'pv')
+    cells=[]
+    for i in range(6):
+        for j in range(4):
+            w=(PW-16)/6
+            h=(PH-16)/4
+            cells.append(soft(box(-PW/2+8+i*w+.42,y0+8+j*h+.5,34+PT-.9,w-.84,h-1,.55),.95,Z))
+    item(moving,'Cells','Solarzellen • symbolische Teilung',Part.Compound(cells),'solar')
+    bars=[]
+    for i in range(6):
+        for k in (0.25,.75):
+            bars.append(box(-PW/2+8+(i+k)*w-.12,y0+8,34+PT-.35,.24,PH-16,.065))
+    item(moving,'Grid','Kontaktstreifen • symbolisch',Part.Compound(bars),'line')
+    if not motor:
+        lock=group('Locks','03 • Zwei M6-Rastungen',(0,0,57),'Settings.Neigung')
+        lock.setExpression('Placement.Base.y','Settings.Rastradius * cos(Settings.Neigung)')
+        lock.setExpression('Placement.Base.z','57 mm + Settings.Rastradius * sin(Settings.Neigung)')
+        for lf in [False,True]:
+            tag="West" if lf else "Ost"
+            lr(lock,'LockPin','Rastbolzen M6',cyl(94,0,0,3,38),'pin')
+            lr(lock,'Inside','Gegenmutter',hexpart(94,0,0,6,5).cut(cyl(93,0,0,3,7)),'dark')
+            for pos,l in [(99,1),(112,6),(130,2)]:
+                lr(lock,'LockCollar','Distanzring',ring(pos,0,0,7,3.1,l),'pin')
+            lr(lock,'HandWheel','Griff • M6',grip(132,0,0),'grip')
+    if motor:
+        outer=group("Cylinder","03 • Gehäuse ab A",(0,240,57),'180 deg - Settings.Phi')
+        inner=group("Piston","04 • Kolbenstange ab B",(0,80,57),'-Settings.Phi')
+        inner.setExpression('Placement.Base.y','80 mm * cos(Settings.Neigung)')
+        inner.setExpression('Placement.Base.z','57 mm + 80 mm * sin(Settings.Neigung)')
+        foot=box(-18,218,15,36,44,5)
+        for xx in (-11,11):
+            for yy in (224,256):
+                foot=foot.cut(cyl(xx,yy,14,2.25,7,Z))
+                item(fixed,'AnchorA','Befestiger A • vereinfacht',cyl(xx,yy,-5,2,25,Z).fuse(cyl(xx,yy,20,3.6,4,Z)),'pin')
+                nut=Part.makeCylinder(4.1,4,V(xx,yy,-4),Z).cut(cyl(xx,yy,-5,2.05,6,Z))
+                item(fixed,'FootNut','Gegenmutter A • vereinfacht',nut,'dark')
+        item(fixed,'BracketA','Grundlasche A',foot,'dark')
+        for lf in [False, True]:
+            tag='West' if lf else 'Ost'
+            lr(fixed,'EarA','Lager A',soft(box(4,231,20,6,18,45),4,X).cut(cyl(3,240,57,2.125,8)),'edge')
+            lr(moving,'EarB','Lager B',soft(box(4,72,-7,6,16,27),3.5,X).cut(cyl(3,80,0,2.125,8)).cut(cyl(7,80,9,1.5,12,Z)),'joint')
+        for g,y,z,tag in [(fixed,240,57,'A'),(moving,80,0,'B')]:
+            item(g,'Pin'+tag,'Bolzen '+tag+' • Ø 4',cyl(-11,y,z,2,22),'pin')
+            for x in (-14,11):
+                item(g,'Head'+tag,'Sicherung '+tag,hexpart(x,y,z,4.5,3),'dark')
+        for g,label in [(outer,'A'),(inner,'B')]:
+            item(g,'Eye'+label,'Gelenkauge '+label,soft(box(-3.5,-6,-5,7,24,10),3.6,X).cut(cyl(-5,0,0,2.125,10)),'pin')
+        item(outer,'MotorCase','Antrieb • vereinfachtes Gehäuse',cyl(0,18,0,13,31,Y).cut(cyl(0,21,0,5,29,Y)),'dark')
+        item(outer,'Tube','Spindelrohr',ring(0,49,0,10,5,80,Y),'tube')
+        item(outer,'Seal','Abstreifring',ring(0,129,0,11,5,6,Y),'seal')
+        item(inner,'Rod','Kolbenstange',cyl(0,18,0,4.5,107,Y),'pin')
+    d.recompute()
+    Gui.activeDocument().activeView().setCameraOrientation(App.Rotation(V(0,0,1),211 if motor else 35).multiply(App.Rotation(V(1,0,0),62)))
+    Gui.activeDocument().activeView().fitAll()
+    return d
+
+if not globals().get("BATCH",False):
+    if not App.GuiUp: raise RuntimeError("Das Makro in FreeCAD mit Oberfläche öffnen.")
+    build(False)
+    build(True)
+

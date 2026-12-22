@@ -1,0 +1,55 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.18,
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.65,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_copper_edge_clearance": 0.4,
+        "min_via_annular_width": 0.15,
+        "min_hole_to_hole": 0.25
+      },
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Solar-A03.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "wire_width": 10
+      }
+    ],
+    "meta": {
+      "version": 0
+    }
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "Blatt-A4-ISO.kicad_wks"
+  },
+  "sheets": [
+    [
+      "12a53ca0-9e8a-458a-968c-04ba7d3ae75b",
+      "Solarsteuerung"
+    ]
+  ],
+  "text_variables": {}
+}

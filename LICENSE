@@ -1,0 +1,28 @@
+Solarkamera IMOU AOV PT – Lizenzen
+Copyright (c) 2026 Jan Unger
+
+Hardware und Dokumentation (CERN-OHL-S-2.0, Text: LICENSES/CERN-OHL-S-2.0.txt)
+  Schaltpläne, Platine, Fertigungsdaten, CAD-Modelle, Schablonen, Tafeln und
+  Texte sowie alle übrigen Dateien, die unten nicht genannt sind.
+
+Software (MIT, Text: LICENSES/MIT.txt)
+  Makefile, latex/*.lua, latex/*.py, latex/*.tex, latex/BUILD-HINWEISE.md und
+  bauleitfaden/Sonnenstand.py.
+
+Ausgenommen, alle Rechte vorbehalten
+  latex/logo-jan-rund-512.png und latex/qr-github-unger-robotics.png (Logo und
+  QR-Code von Jan Unger). Wer die Satzvorlage nutzt, ersetzt beide.
+
+Fremde Bestandteile mit eigener Lizenz
+  latex/fonts/  Schriften Dritter, Lizenztexte daneben:
+                JetBrains Mono und Oswald (SIL Open Font License 1.1),
+                DejaVu Sans (Bitstream-Vera-/Arev-Lizenz),
+                TeX Gyre Pagella (GUST Font License)
+  KiCad-Ordner  Standard-Symbole und -Footprints aus der KiCad-Bibliothek
+                (CC BY-SA 4.0 mit Ausnahme für Entwürfe,
+                https://www.kicad.org/libraries/license/)
+
+Herstellerunterlagen (Datenblätter, Anleitungen) gehören nicht dazu und liegen
+nicht im Repository; siehe VEROEFFENTLICHUNG.md.
+
+SPDX-License-Identifier: CERN-OHL-S-2.0 AND MIT

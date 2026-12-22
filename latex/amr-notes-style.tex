@@ -1,0 +1,340 @@
+% ============================================================
+% AMR-Notizen-Stil (helle Variante des AMR-Dashboard-Farbdesigns)
+% Verwendung:
+%   a) pandoc -H latex/amr-notes-style.tex   (Markdown -> PDF)
+%   b) via vorlage.tex in eigenständigen XeLaTeX-Dokumenten
+% \AmrPath = Pfad zum Ordner verstehen/latex/ (Default: latex/)
+% ============================================================
+\providecommand{\AmrPath}{latex/}
+
+% ---------- Öffnungs-Ansicht: KEIN Lesezeichen-Panel ----------
+% pdfpagemode=UseNone muss als PAKETOPTION an hyperref gehen: ein spätes
+% \hypersetup (via \AtBeginDocument) wird vom danach ladenden bookmark-Paket
+% wieder auf UseOutlines gesetzt -> Lesezeichen-Panel klappt sonst doch auf.
+% Bei pandoc >= 3.10 wird dieser -H-Header VOR \usepackage{hyperref} eingefügt,
+% daher greift die Option. (pdfstartview=Fit steht unten im \AtBeginDocument.)
+\PassOptionsToPackage{pdfpagemode=UseNone}{hyperref}
+
+% ---------- Farben (AMR-Palette, für hellen Grund abgeleitet) ----------
+\definecolor{amrdark}{HTML}{0B131E}   % Original-Hintergrund -> Titel/Balken
+\definecolor{amrpanel}{HTML}{F2F6FA}  % white-lv -> Panelflächen
+\definecolor{amrline}{HTML}{C9D5E2}   % line, aufgehellt -> Rahmen/Trennlinien
+\definecolor{amrcyan}{HTML}{007A99}   % cyan abgedunkelt -> Primärakzent
+\definecolor{amrgreen}{HTML}{0B8A3E}  % green abgedunkelt -> Positiv/Praxis
+\definecolor{amrorange}{HTML}{C25E0F} % orange abgedunkelt -> Warnung/Esoterik
+\definecolor{amrred}{HTML}{C21E3C}    % red abgedunkelt -> kritisch
+\definecolor{amrwarm}{HTML}{C1121F}   % warmer Akzent -> Tags, Titel-Trennlinie, Code-Kommentare
+\definecolor{amrtxt}{HTML}{1A2430}    % Fließtext
+\definecolor{amrmut}{HTML}{5C6E82}    % Sekundär/Metadaten
+\color{amrtxt}
+
+% ---------- Schriften ----------
+% Alle Schriften werden aus \AmrPath fonts/ geladen (Path-basiert),
+% damit der Build ohne systemweit installierte Fonts läuft (Linux + macOS).
+\defaultfontfeatures{Ligatures=TeX}
+% Fließtext: TeX Gyre Pagella (Palatino-Klon) — akademische Serifenschrift mit
+% großer x-Höhe, sehr gut lesbar bei 11pt. OTF aus fonts/ (path-basiert, portabel).
+\setmainfont[Path=\AmrPath fonts/,
+  UprightFont=texgyrepagella-regular.otf,
+  BoldFont=texgyrepagella-bold.otf,
+  ItalicFont=texgyrepagella-italic.otf,
+  BoldItalicFont=texgyrepagella-bolditalic.otf]{TeXGyrePagella}
+\setsansfont[Path=\AmrPath fonts/,
+  UprightFont=DejaVuSans.ttf,
+  BoldFont=DejaVuSans-Bold.ttf,
+  ItalicFont=DejaVuSans-Oblique.ttf,
+  BoldItalicFont=DejaVuSans-BoldOblique.ttf]{DejaVuSans}
+\newfontfamily\oswald[Path=\AmrPath fonts/,
+  UprightFont=Oswald-Regular.ttf,
+  BoldFont=Oswald-SemiBold.ttf]{Oswald}
+% Mono OHNE TeX-Ligaturen (sonst wird "--" in Codeblöcken zum Halbgeviertstrich)
+\defaultfontfeatures{}
+\setmonofont[Path=\AmrPath fonts/,
+  UprightFont=JetBrainsMono-Regular.ttf,
+  BoldFont=JetBrainsMono-Bold.ttf,
+  ItalicFont=JetBrainsMono-Italic.ttf,
+  Scale=0.90]{JetBrainsMono}
+
+% Glyphen-Fallback (Oswald fehlen Pfeile): DejaVu Sans einspringen lassen
+\newfontfamily\dvsansfb[Path=\AmrPath fonts/,UprightFont=DejaVuSans.ttf]{DejaVuSans}
+\usepackage{newunicodechar}
+\newunicodechar{→}{{\dvsansfb\symbol{"2192}}}
+\newunicodechar{↔}{{\dvsansfb\symbol{"2194}}}
+\newunicodechar{←}{{\dvsansfb\symbol{"2190}}}
+\newunicodechar{⚠}{{\dvsansfb\color{amrorange}\symbol{"26A0}}}
+\newunicodechar{✓}{{\dvsansfb\symbol{"2713}}}% U+2713 (schmales Häkchen)
+\newunicodechar{✔}{{\dvsansfb\symbol{"2714}}}% U+2714 (fettes Häkchen)
+\newunicodechar{✖}{{\dvsansfb\symbol{"2716}}}
+\newunicodechar{✦}{{\dvsansfb\symbol{"2726}}}
+\newunicodechar{⟲}{{\dvsansfb\symbol{"27F2}}}
+\newunicodechar{↺}{{\dvsansfb\symbol{"21BA}}}% Drehpfeile in ASCII-Skizzen
+\newunicodechar{↻}{{\dvsansfb\symbol{"21BB}}}% (JetBrains Mono hat sie nicht)
+\newunicodechar{↶}{{\dvsansfb\symbol{"21B6}}}
+\newunicodechar{↷}{{\dvsansfb\symbol{"21B7}}}
+\newunicodechar{⇄}{{\dvsansfb\symbol{"21C4}}}% Wechselwirkung Fahrer/Fahrzeug/Umwelt
+\newunicodechar{★}{{\dvsansfb\symbol{"2605}}}% Bewertungssterne in Vergleichstabellen
+\newunicodechar{☆}{{\dvsansfb\symbol{"2606}}}% (Pagella hat beide nicht)
+\newunicodechar{⛔}{{\dvsansfb\color{amrred}\symbol{"2298}}}% kein Font mit U+26D4 vorhanden -> ⊘
+\newunicodechar{₁}{\textsubscript{1}}% Indizes in Formeln (U₁, n₁, A₁ …)
+\newunicodechar{₂}{\textsubscript{2}}% CO₂ auch in Oswald-Überschriften
+\newunicodechar{ₙ}{\textsubscript{n}}% laufender Index (Uₙ)
+
+% ---------- Akademische Mathe-Schrift (für Berechnungen) ----------
+% unicode-math + TeX Gyre Pagella Math (OpenType, Palatino-Stil) — harmoniert
+% mit dem Pagella-Fließtext. Formeln $…$ / \[…\] erscheinen so in akademischer
+% Mathe-Schrift statt im blassen Computer-Modern-Default. pandoc lädt amsmath/
+% amssymb im Template; unicode-math (unser -H) kommt danach und übernimmt die
+% Symbole (etwaige „redefined"-Infos im Log sind harmlos). Font lokal aus fonts/.
+\usepackage{unicode-math}
+\usepackage{mathtools}
+\setmathfont{texgyrepagella-math.otf}[Path=\AmrPath fonts/]
+
+% ---------- Einheiten: siunitx (nach unicode-math laden!) ----------
+% Messwerte werden in den Notizen als \qty{12}{\volt} / \qtyrange{0,5}{1}{\volt}
+% geschrieben, Einheiten allein als \unit{\ohm}. Vorteil gegenüber „12 V" im
+% Fließtext: Zahl und Einheit werden nie getrennt umbrochen, der Abstand ist
+% einheitlich (schmales Leerzeichen) und die Einheit steht garantiert aufrecht.
+% Eingabe mit deutschem Dezimalkomma (0,5); Ausgabe ebenso.
+\usepackage{siunitx}
+\sisetup{
+  locale = DE,                      % deutsche Konvention (Dezimalkomma, „bis")
+  input-decimal-markers = {,.},      % Quelle darf 0,5 ODER 0.5 schreiben
+  output-decimal-marker = {,},
+  group-separator = {\,},            % 1 500 V statt 1500 V
+  group-minimum-digits = 4,
+  group-digits = integer,            % NUR Vorkommastellen gruppieren
+                                     % (sonst wird 0,0175 zu „0,017 5")
+  per-mode = symbol,                 % Ω·mm²/m, V/Div  (statt Bruch)
+  range-units = single,              % „0,5–1 V" statt „0,5 V bis 1 V"
+  range-phrase = {–},                % Halbgeviert wie in den Notizen
+  detect-all                         % Einheiten übernehmen Schrift der Umgebung
+                                     % (sonst falsche Schrift in fett/kursiv)
+}
+% Einheiten aus der Kfz-/Bus-Praxis, die siunitx nicht kennt.
+% ACHTUNG: \div ist der Mathe-Operator ÷ — Oszi-„Div" darf NICHT so heißen.
+\DeclareSIUnit{\bit}{Bit}
+\DeclareSIUnit{\byte}{Byte}
+\DeclareSIUnit{\baud}{Baud}
+\DeclareSIUnit{\oszidiv}{Div}
+\DeclareSIUnit{\amperehour}{Ah}      % \ampere\hour ergäbe „A h" (falsch getrennt)
+
+% ---------- Task-List-Checkboxen (pandoc: „- [ ]" / „- [x]") ----------
+% pandoc rendert sie als Mathe-Symbole \square / \boxtimes (im Mathe-Font, wirkt
+% fremd). Wir zeichnen beide als echte Vektor-Glyphen aus DejaVu Sans: leeres
+% Kästchen ☐ (U+2610) für offen; für erledigt ein SCHWARZES Kästchen ☐ mit einem
+% ROTEN Häkchen ✓ (U+2713) zentriert darüber (via \ooalign — zwei getrennt
+% einfärbbare Glyphen; das Einzelglyph ☑/U+2611 ginge nur einfarbig). Das Rot ist
+% das vivide AMR-Dashboard-Rot #FF3B5C (aus AMR-Dashboard-Farbdesign), NICHT das
+% für hellen Grund abgedunkelte amrred (#C21E3C, bleibt „kritisch" vorbehalten).
+% Ersetzt das X-Kästchen ☒. \AtBeginDocument: erst nach unicode-math/amssymb;
+% \ifdefined schützt Dokumente ohne Checkboxen; \mbox schaltet aus dem Mathemodus.
+\definecolor{amrcheckred}{HTML}{FF3B5C}   % Haken-Rot aus AMR-Dashboard-Farbdesign
+\AtBeginDocument{%
+  \ifdefined\square\def\square{\mbox{\dvsansfb\symbol{"2610}}}\fi
+  \ifdefined\boxtimes\def\boxtimes{\mbox{\ooalign{%
+    \hfil{\dvsansfb\symbol{"2610}}\hfil\cr
+    \hfil\raisebox{0.15ex}{\dvsansfb\color{amrcheckred}\symbol{"2713}}\hfil\cr}}}\fi}
+
+% ---------- Grundsatz: Zeilenabstand & Absätze ----------
+\usepackage{setspace}
+\setstretch{1.3}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+% Umbruch: mehr Toleranz + Notausdehnung, damit lange Komposita
+% (z. B. „Nieren-/Krebserkrankung") nicht in den Rand ragen.
+\tolerance=2000
+\emergencystretch=3em
+
+% ---------- Überschriften (Oswald + Akzentfarben) ----------
+\usepackage{titlesec}
+\titleformat{\section}
+  {\oswald\bfseries\LARGE\color{amrcyan}}{\thesection}{0.6em}{}
+  [\vspace{1pt}{\color{amrline}\titlerule[1pt]}]
+\titleformat{\subsection}
+  {\oswald\bfseries\Large\color{amrtxt}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}
+  {\oswald\large\color{amrmut}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{20pt}{8pt}
+\titlespacing*{\subsection}{0pt}{14pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+% ---------- Listen ----------
+\usepackage{enumitem}
+\setlist{itemsep=2pt, topsep=4pt, parsep=0pt, leftmargin=1.5em}
+\setlist[itemize,1]{label=\textcolor{amrcyan}{\small\textbullet}}
+\setlist[itemize,2]{label=\textcolor{amrmut}{\small--}}
+\setlist[itemize,3]{label=\textcolor{amrline}{\tiny\(\blacksquare\)}}
+\setlist[enumerate,1]{label=\textcolor{amrcyan}{\bfseries\arabic*.}}
+
+% ---------- Tabellen ----------
+% booktabs/longtable/etoolbox explizit laden: pandoc bindet sie nur ein,
+% wenn das Dokument selbst Tabellen bzw. einen Untertitel enthält.
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{etoolbox}
+\usepackage{colortbl}
+\arrayrulecolor{amrline}
+\renewcommand{\arraystretch}{1.3}
+\AtBeginEnvironment{longtable}{\small\rmfamily}
+\setlength{\heavyrulewidth}{1.1pt}
+\setlength{\lightrulewidth}{0.6pt}
+\setlength{\tabcolsep}{8pt}            % etwas mehr Spaltenluft -> lesbarer
+
+% ---------- Zebra-Streifen für Tabellen (bessere Lesbarkeit) ----------
+% pandoc lädt xcolor ohne [table]; da wir colortbl danach laden, ist \rowcolors
+% dennoch verfügbar. Wir umschließen longtable, damit JEDE Tabelle frisch mit
+% alternierender Zeilenfarbe startet: ab Zeile 2 abwechselnd getönt/weiß, die
+% Kopfzeile (Zeile 1) bleibt ungetönt. Der zuvor gesetzte \small\rmfamily-Hook
+% steckt schon im hier einge-let-eten \longtable und bleibt so erhalten.
+% Kopfzeilen werden zusätzlich per Lua-Filter (tabellenkopf.lua) fett gesetzt.
+% (Makronamen ohne @, da dieser Header im Dokument-Preamble landet, wo @ kein
+% Buchstabe ist — sonst „Missing \begin{document}".)
+\definecolor{amrzebra}{HTML}{EDF4F6}   % sehr helles Cyan für gerade Zeilen
+\let\amrOldLongtable\longtable
+\let\amrEndOldLongtable\endlongtable
+\renewenvironment{longtable}{%
+  \rowcolors{2}{amrzebra}{white}\amrOldLongtable}{\amrEndOldLongtable}
+
+% ---------- Zitate: Panelfläche mit Cyan-Akzentbalken ----------
+\usepackage{mdframed}
+\surroundwithmdframed[
+  topline=false, bottomline=false, rightline=false,
+  linewidth=2.5pt, linecolor=amrcyan,
+  backgroundcolor=amrpanel,
+  innerleftmargin=10pt, innerrightmargin=8pt,
+  innertopmargin=6pt, innerbottommargin=6pt,
+  skipabove=8pt, skipbelow=8pt]{quote}
+
+% ---------- Wikilink-Referenzen ([[...]] via callouts.lua) ----------
+% Interne Vault-Verweise: farbig als Referenz kenntlich, nicht klickbar
+\newcommand{\wikiref}[1]{\textcolor{amrcyan}{#1}}
+
+% ---------- Callout-Boxen (Obsidian [!note] etc., via callouts.lua) ----------
+% #1 = Akzentfarbe, #2 = Titel
+\newenvironment{callout}[2]{%
+  \begin{mdframed}[topline=false, bottomline=false, rightline=false,
+    linewidth=2.5pt, linecolor=#1, backgroundcolor=amrpanel,
+    innerleftmargin=10pt, innerrightmargin=8pt,
+    innertopmargin=6pt, innerbottommargin=6pt,
+    skipabove=8pt, skipbelow=8pt]%
+  {\oswald\bfseries\color{#1}#2\par}\smallskip\ignorespaces}%
+{\end{mdframed}}
+
+% ---------- Codeblöcke: eingesenkte Panelfläche ----------
+\surroundwithmdframed[
+  linewidth=0.6pt, linecolor=amrline,
+  backgroundcolor=amrpanel,
+  innerleftmargin=8pt, innerrightmargin=6pt,
+  innertopmargin=5pt, innerbottommargin=5pt,
+  skipabove=8pt, skipbelow=8pt]{verbatim}
+\makeatletter
+\def\verbatim@font{\ttfamily\footnotesize\color{amrtxt}}
+\makeatother
+
+% Syntax-gehighlightete Codeblöcke (```lang → pandoc Highlighting/Shaded, auf
+% fancyvrb-Verbatim aufsetzend) brechen lange Zeilen standardmäßig NICHT um und
+% laufen dann über den rechten Rand. fvextra erweitert fancyvrb um breaklines;
+% wir definieren die Highlighting-Umgebung neu. Unser -H-Header wird nach pandocs
+% eigener \DefineVerbatimEnvironment{Highlighting} in die Präambel eingefügt, also
+% gewinnt diese Fassung. breakanywhere: bricht auch lange Tokens ohne Leerzeichen;
+% breaksymbolleft: dezenter Umbruch-Pfeil in Zeilenfarbe an der Fortsetzung.
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{%
+  commandchars=\\\{\}, fontsize=\footnotesize,
+  breaklines, breakanywhere,
+  breaksymbolleft={\textcolor{amrline}{\footnotesize$\hookrightarrow$}}}
+
+% Code-Kommentare im warmen Akzent statt pandoc-Default (blasses Cyan).
+% pandoc definiert Token-Makros und Shaded nur, wenn das Dokument gehighlighteten
+% Code enthält -> \providecommand/\ifdefined als Fallback, damit auch Dokumente
+% ohne pandoc-Highlighting kompilieren (z. B. nur ```markdown via mdcode.lua).
+% CommentTok = normale Kommentare, DocumentationTok/CommentVarTok = Doku-
+% Kommentare (///, @param) — alle drei einheitlich, kursiv bleibt erhalten.
+\AtBeginDocument{%
+  \providecommand{\CommentTok}[1]{#1}%
+  \renewcommand{\CommentTok}[1]{\textcolor{amrwarm}{\textit{#1}}}%
+  \providecommand{\DocumentationTok}[1]{#1}%
+  \renewcommand{\DocumentationTok}[1]{\textcolor{amrwarm}{\textit{#1}}}%
+  \providecommand{\CommentVarTok}[1]{#1}%
+  \renewcommand{\CommentVarTok}[1]{\textcolor{amrwarm}{\textit{#1}}}%
+  \providecommand{\NormalTok}[1]{#1}%
+  \ifdefined\Shaded\else\newenvironment{Shaded}{}{}\fi}
+
+% ---------- Links & Öffnungs-Ansicht ----------
+% pandoc >= 3.10 fügt diesen Header VOR dem Laden von hyperref ein; daher
+% den Aufruf bis \begin{document} verzögern (dann ist hyperref sicher geladen
+% und unsere Farben überschreiben pandocs Default).
+% pdfstartview=Fit -> beim Öffnen ganze Seite ans Fenster angepasst (formatfüllend
+%   groß). Alternativen: FitH = Seitenbreite füllen, FitV = Seitenhöhe.
+%   (Das Einklappen des Lesezeichen-Panels erledigt pdfpagemode=UseNone ganz oben.)
+% Hinweis: Adobe Acrobats „Alle Tools"-Seitenschiene ist eine App-Einstellung,
+% keine Dokumenteigenschaft — sie lässt sich per PDF nicht steuern (einmal per
+% × schließen; Acrobat merkt sich das). PageMode + StartView wirken viewerweit.
+\AtBeginDocument{\hypersetup{colorlinks=true, linkcolor=amrcyan, urlcolor=amrcyan, citecolor=amrcyan,
+  pdfstartview=Fit}}
+
+% ---------- Kopf-/Fußzeile ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.6pt}
+\renewcommand{\headrule}{{\color{amrline}\hrule width\headwidth height\headrulewidth}}
+\makeatletter
+\fancyhead[L]{{\oswald\small\color{amrmut}\@title}}
+\fancyhead[R]{{\oswald\small\color{amrmut}\nouppercase{\rightmark}}}
+\makeatother
+\fancyfoot[C]{{\oswald\small\color{amrmut}\thepage}}
+
+% ---------- Titel ----------
+% Optionales Titelbild: \AmrTitleImage per Dokument setzen (\def in
+% header-includes). Leer => keine Abbildung (andere Dokumente unberührt).
+\usepackage{graphicx}
+\providecommand{\AmrTitleImage}{}
+\newcommand{\subtitle}[1]{\gdef\amrsubtitle{#1}}
+\gdef\amrsubtitle{}
+% Tags aus dem Frontmatter (via \def\AmrTags{a,b,c} in header-includes gesetzt).
+% Leer => Tag-Zeile entfaellt. Darstellung als #tags im warmen Akzent,
+% ohne Hintergrundflaeche.
+\providecommand{\AmrTags}{}
+\newcommand{\amrtagchip}[1]{%
+  \mbox{{\oswald\footnotesize\color{amrwarm}\##1}}%
+  \hspace{4pt}\allowbreak}
+% \@for expandiert das Listen-Macro und trennt an den Kommas -> ein Chip je Tag.
+\makeatletter
+\newcommand{\amrtagline}{\@for\amr@tag:=\AmrTags\do{\amrtagchip{\amr@tag}}}
+\makeatother
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}%
+  \begin{flushleft}
+  {\oswald\bfseries\fontsize{26}{30}\selectfont\color{amrdark}\@title\par}
+  \ifx\amrsubtitle\empty\else
+    {\vspace{4pt}\oswald\Large\color{amrmut}\amrsubtitle\par}\fi
+  \ifx\AmrTags\empty\else
+    {\vspace{7pt}\raggedright\amrtagline\par}\fi
+  \vspace{8pt}{\color{amrcyan}\rule{\linewidth}{3pt}}\par
+  {\oswald\large\color{amrmut}%
+    \ifx\@author\@empty\@date\else\@author\ \textperiodcentered\ \@date\fi\par}
+  \end{flushleft}
+  \ifx\AmrTitleImage\empty\else
+    \vspace{1.6em}%
+    \begin{center}\includegraphics[width=\linewidth]{\AmrTitleImage}\end{center}%
+  \fi
+  \vspace{1.5em}}
+\makeatother
+
+% ---------- Ecken-Branding Seite 1: Rund-Logo + GitHub-QR ----------
+% Logo oben links, QR-Code unten rechts, je 8pt vom Papierrand — nur auf
+% Seite 1 (Stern-Variante von \AddToShipoutPictureFG). Bilder aus \AmrPath.
+% QR ohne sichtbare URL, aber klickbar (https://github.com/unger-robotics);
+% die Scan-Ruhezone steckt als weisser Rand im QR-Bild selbst. Fallback:
+% baut ein eigenständiges Dokument ohne hyperref, wird \href zum reinen Bild.
+\usepackage{eso-pic}
+\newcommand{\AmrBrandURL}{https://github.com/unger-robotics}
+\AtBeginDocument{\providecommand{\href}[2]{#2}}
+\AddToShipoutPictureFG*{%
+  \put(\LenToUnit{8pt},\LenToUnit{\dimexpr\paperheight-8pt-56pt\relax}){%
+    \includegraphics[width=56pt]{\AmrPath logo-jan-rund-512.png}}%
+  \put(\LenToUnit{\dimexpr\paperwidth-8pt-46pt\relax},\LenToUnit{8pt}){%
+    \href{\AmrBrandURL}{\includegraphics[width=46pt]{\AmrPath qr-github-unger-robotics.png}}}%
+}

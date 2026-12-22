@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+"""Außenanlage A03 • Freiraumplanung in mm, FreeCAD 1.0.
+Vereinfachte Hüllkörper für die Wahl des Gehäuses. Keine Bohr- oder Fräsvorlage.
+Die tatsächlich nutzbare Geometrie hängt von Rippen, Gehäuseboden und Deckel ab.
+"""
+import FreeCAD as App, FreeCADGui as Gui, Part
+from math import *
+V=App.Vector
+palette={'case':'CADAE0','plate':'E2EBED','green':'117975','blue':'30587F','signal':'639BA0',
+         'orange':'E59542','metal':'839CA7','contact':'BBD3DB','ink':'133452','black':'344860','white':'F5F6F2'}
+def color(tag):
+    return tuple(int(palette[tag][i:i+2],16)/255 for i in [0,2,4])
+def shape(x,y,z,w,h,d):
+    return Part.makeBox(w,h,d,V(x,y,z))
+def pbox(x0,y0,z0,w,h,d):
+    # Plattenursprung links oben. Z = 0 liegt auf der Oberseite der Montageplatte.
+    return shape(25+x0,275-y0-h,26+z0,w,h,d)
+def roundblock(x,y,z,w,h,d,r):
+    a=shape(x,y,z,w,h,d)
+    return a.makeFillet(r,[e for e in a.Edges if abs(e.tangentAt(0).z)>.999])
+def make():
+    d=App.newDocument("GEOS_Planung")
+    d.Label="GEOS 3030 • Einbauraum A03"
+    d.License="CERN Open Hardware Licence strongly-reciprocal"
+    d.LicenseURL="https://cern-ohl.web.cern.ch/"
+    def grp(name,label):
+        gr=d.addObject("App::Part",name)
+        gr.Label=label
+        return gr
+    gl=grp("Housing","01 • Hüllmaße und Platte")
+    gs=grp("Supply","02 • Versorgung und Tragschiene")
+    gb=grp("Boards","03 • Steuerung und Treiber")
+    gw=grp("Terminals","04 • Klemmen und Kabelwege")
+    gd=grp("Cover","05 • Deckel mit Leertaste einblenden")
+    ge=grp("Remote","06 • Sensorbox separat, einblenden")
+    def put(g,name,tit,solid,c):
+        assert solid.isValid()
+        o=d.addObject('Part::Feature',name)
+        g.addObject(o)
+        o.Shape=solid
+        o.Label=tit
+        o.ViewObject.ShapeColor=color(c)
+        o.ViewObject.LineWidth=1.0
+        o.ViewObject.LineColor=tuple(.45*u for u in color(c))
+        o.ViewObject.DisplayMode='Flat Lines'
+        return o
+    shell=roundblock(0,0,0,300,300,169,10).cut(shape(14.5,14.5,11,271,271,162))
+    put(gl,'HousingEnvelope','GEOS-L 3030-18-o • Außen- und Innenhülle',shell,'case')
+    X,Y=129,24.5
+    mp=pbox(0,0,-5,250,250,5)
+    pcb=pbox(X,Y,10,100,90,1.6)
+    for x in (5,95):
+        for y in (5,85):
+            def cyl(r,h,z):return Part.makeCylinder(r,h,V(25+X+x,275-Y-y,26+z))
+            mp=mp.cut(cyl(1.7,7,-6))
+            pcb=pcb.cut(cyl(1.6,4,9))
+            put(gb,'SupportPCB','M3 • Distanz 10 mm',cyl(3,10,0).cut(cyl(1.5,12,-1)),'metal')
+    put(gl,'InsulatingPlate','MPI-3030 • 250 × 250 × 5',mp,'plate')
+    put(gb,'Controller','A03 • 100 × 90 × 1,6 mm',pcb,'green')
+    for u in (8,242):
+        for v in (8,242):
+            put(gl,'Support','Stütze • Position angenommen',Part.makeCylinder(5,10,V(u+25,275-v,11)),'metal')
+    put(gd,'Lid','Deckel • angenommene Teilung',roundblock(0,0,169,300,300,11,10),'case')
+    put(gs,'Rail','TS 35 • Hüllraum',pbox(11,72.5,0,104,35,7.5),'metal')
+    for x,n in [(20,'F1'),(40,'F2'),(60,'Q1')]:
+        put(gs,'FuseSwitch',n+' • Modulplatz 18 × 86',pbox(x,45,7.5,18,86,57),'white')
+        put(gs,'Actuator',n+' • Bedienung',pbox(x+4,81,64.5,10,20,7),'orange' if n=='Q1' else 'blue')
+    put(gs,'DCConverter','G1 • DDR-15G-5 • 17,5 × 90 × 54,5',pbox(90,45,7.5,17.5,90,54.5),'green')
+    # Anwenderplatine mit Hüllmaßen. Stecker und Antenne separat anprobieren.
+    for ref,x,y,w,h,r in [('A1',43.62,11.62,18,21,'blue'),('A2',64.35,52.62,15.24,17.78,'green')]:
+        put(gb,'Modul',ref+' • Modulraum',pbox(X+x-w/2,Y+y-h/2,22.6,w,h,4.5),r)
+        for k in (-1,1):
+            t=7.62 if ref=='A1' else 6.35
+            put(gb,'Header',ref+' • Buchsenleiste',pbox(X+x+k*t-1.27,Y+y-8.89,11.6,2.54,17.78,11),'black')
+    put(gb,'Plug','USB-C • Kabelraum prüfen',pbox(X+37.62,Y-21,20,12,22,10),'metal')
+    put(gb,'Chip','U1 • INA226',pbox(X+74.5,Y+22.5,11.6,3,3,1.2),'ink')
+    put(gb,'Shunt','R3 • 20 mΩ',pbox(X+72.85,Y+16.4,11.6,6.3,3.2,0.8),'black')
+    put(gb,'Cap','C2 • Ø8 × 12,5 mm',Part.makeCylinder(4,12.5,V(25+X+79.75,275-Y-36,37.6)),'blue')
+    for num,x,y,count,deg in [(1,28,6,4,180),(2,73,6,2,180),(3,86,6,2,180),(4,94,45,2,90),(5,94,60,2,90),(6,31,84,4,0),(7,55,84,4,0),(8,12,84,3,0)]:
+        def rot(body):
+            body.rotate(V(25+X+x,275-Y-y,26),V(0,0,1),deg)
+            return body
+        put(gb,'JBlock','J'+str(num)+' • MKDS 5,08',rot(pbox(X+x-2.54,Y+y-5.2,11.6,count*5.08,9.8,13)), 'orange' if num in [4,5] else 'blue')
+        for k in range(count):
+            put(gb,'ClampScrew','J'+str(num)+'.'+str(k+1),rot(Part.makeCylinder(1.6,.6,V(25+X+x+k*5.08,275-Y-y,26+24.6))),'metal')
+    for j in range(6):
+        x=25+j*40
+        name='W'+str(j+1)
+        col='orange' if j<2 else 'green' if j==5 else 'blue'
+        put(gw,'Clamps',name+' • Platz für Klemmen',pbox(x-15,193,0,30,26,34),'contact')
+        put(gw,'Mark',name+' • Kennzeichnung',pbox(x-8,199,34,16,12,1),col)
+        # Nur außen angesetzte Platzhalter. Durchbrüche und Gegenmuttern erst nach Anprobe.
+        sh=Part.makeCylinder(11,23,V(x+25,-23,76),V(0,1,0))
+        sh=sh.fuse(Part.makeCylinder(7.5,6,V(x+25,-29,76),V(0,1,0)))
+        put(gw,'Gland',name+' • Platzhalter für Kabeleinführung',sh,'metal')
+        put(gw,'Cable',name+' • Richtung nach unten',Part.makeCylinder(3.2,22,V(x+25,-51,76),V(0,1,0)),col)
+    put(ge,'Box','BOX4U • 65 × 50 × 35, am bewegten Träger',roundblock(337,125,0,65,50,35,4),'case')
+    d.recompute()
+    gd.Visibility=False
+    ge.Visibility=False
+    Gui.activeDocument().activeView().viewTop()
+    Gui.activeDocument().activeView().fitAll()
+    return d
+if not globals().get("BATCH",False):
+    make()
+

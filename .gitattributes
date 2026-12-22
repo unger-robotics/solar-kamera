@@ -1,0 +1,2 @@
+# CSV mit CRLF unverändert lassen (Semikolon-CSV für Excel und Numbers)
+*.csv -text

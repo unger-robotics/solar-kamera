@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Was gehört in die Steuerbox und was bleibt draußen?</title><desc id="desc">Zwei getrennte Versorgungen für die Kamera und die verstellbare Halterung Technische Lerntafel 1 von 3. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    AUSSENANLAGE A02 • ÜBERSICHT    /    01 von 3</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Was gehört in die Steuerbox und was bleibt draußen?</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Zwei getrennte Versorgungen für die Kamera und die verstellbare Halterung</text>
+<rect x="43" y="168" width="1834" height="186" rx="16" fill="#F2FAFF" stroke="#389AC0" stroke-width="2"/>
+<g transform="translate(197 263) scale(0.78)">
+<rect x="-13" y="15" width="26" height="70" rx="5" fill="#96BED1" stroke="#09264D" stroke-width="4"/>
+<path d="M-48,82 31,82 53,96 -26,96 Z" fill="#FFFFFF" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-86,-85 122,-85 81,62 -126,62 -126,51 Z" fill="#7CACC6" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="skewX(-16)">
+<rect x="-110" y="-90" width="220" height="142" rx="5" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+<rect x="-101" y="-81" width="202" height="124" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2"/>
+<path d="M-67.333,-81 L-67.333,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M-33.667,-81 L-33.667,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M0,-81 L0,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M33.667,-81 L33.667,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M67.333,-81 L67.333,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M-101,-39.667 L101,-39.667" stroke="#9ADDE9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-101,1.667 L101,1.667" stroke="#9ADDE9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-84,-80 L-84,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M-50.333,-80 L-50.333,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M-16.667,-80 L-16.667,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M17,-80 L17,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M50.667,-80 L50.667,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M84.333,-80 L84.333,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+</g>
+</g>
+<text x="321" y="232" fill="#09264D" font-size="31" font-weight="700" text-anchor="start">IMOU-Solarpanel</text>
+<text x="322" y="272" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">5 W Nennleistung</text>
+<path d="M646,258 L1077,258" stroke="#076D75" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M1091,258 1073.26,267.236 1073.26,248.764 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="866" y="235" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">Originalkabel</text>
+<text x="866" y="296" fill="#175582" font-size="23" font-weight="400" text-anchor="middle">Kein Abzweig zum Motor</text>
+<g transform="translate(1203 274) scale(0.79)">
+<rect x="-55" y="-114" width="110" height="49" rx="10" fill="#B3DFEC" stroke="#09264D" stroke-width="4"/>
+<rect x="-71" y="-86" width="142" height="40" rx="10" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+<rect x="-88" y="-70" width="176" height="139" rx="44" fill="url(#case)" stroke="#09264D" stroke-width="4"/>
+<rect x="-68" y="-54" width="136" height="135" rx="48" fill="#194567" stroke="#09264D" stroke-width="4"/>
+<circle cx="0" cy="13" r="48" fill="#306489" stroke="#09264D" stroke-width="5"/>
+<circle cx="0" cy="13" r="35" fill="#0A2444" stroke="#78CED9" stroke-width="3"/>
+<circle cx="0" cy="13" r="21" fill="#041731" stroke="#447998" stroke-width="3"/>
+<circle cx="-10" cy="1" r="8" fill="#B6F5FF" stroke="none" stroke-width="0"/>
+<rect x="-62" y="-32" width="16" height="30" rx="7" fill="#FFF0B7" stroke="#09264D" stroke-width="2"/>
+<circle cx="-49" cy="43" r="5" fill="#87DBE8" stroke="none" stroke-width="0"/>
+<rect x="46" y="-32" width="16" height="30" rx="7" fill="#FFF0B7" stroke="#09264D" stroke-width="2"/>
+<circle cx="49" cy="43" r="5" fill="#87DBE8" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-69" r="4" fill="#076D75" stroke="none" stroke-width="0"/>
+</g>
+<text x="1311" y="232" fill="#09264D" font-size="31" font-weight="700" text-anchor="start">IMOU AOV PT</text>
+<text x="1312" y="271" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Akku und Laderegler in der Kamera</text>
+<rect x="43" y="402" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="56" y="417" width="106" height="133" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="175" y="444" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">12-V-Versorgung</text>
+<text x="175" y="486" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Extern abgesichert mit F0</text>
+<text x="175" y="520" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Q0 von Hand erreichbar</text>
+<g transform="translate(109 484)">
+<rect x="-37" y="-34" width="74" height="71" rx="7" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<text x="0" y="-3" fill="#175582" font-size="24" font-weight="700" text-anchor="middle">12 V</text>
+<path d="M-22,10 L22,10" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M-22,20 L22,20" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="6 5"/>
+<rect x="-25" y="-42" width="12" height="8" rx="2" fill="#175582" stroke="none" stroke-width="0"/>
+<rect x="13" y="-42" width="12" height="8" rx="2" fill="#175582" stroke="none" stroke-width="0"/>
+</g>
+<rect x="43" y="599" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="56" y="614" width="106" height="133" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="175" y="641" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Handbedienung</text>
+<text x="175" y="683" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">S1 steiler  ·  S2 flacher</text>
+<text x="175" y="717" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Separates Tastergehäuse</text>
+<g transform="translate(109 681)">
+<rect x="-32" y="-46" width="64" height="92" rx="7" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<circle cx="0" cy="-20" r="17" fill="#076D75" stroke="none" stroke-width="0"/>
+<path d="M-9,-16 9,-16 0,-27 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="20" r="17" fill="#076D75" stroke="none" stroke-width="0"/>
+<path d="M-9,16 9,16 0,27 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="43" y="796" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="56" y="811" width="106" height="133" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="175" y="838" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Neigungssensor</text>
+<text x="175" y="880" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">ADXL345 am Panelträger</text>
+<text x="175" y="914" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Eigene kleine Box, starr fixiert</text>
+<g transform="translate(109 878)">
+<rect x="-40" y="-39" width="80" height="78" rx="7" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<rect x="-29" y="-25" width="58" height="50" rx="4" fill="#076D75" stroke="none" stroke-width="0"/>
+<circle cx="-18" cy="16" r="2.4" fill="#FDD17D" stroke="none" stroke-width="0"/>
+<circle cx="-6" cy="16" r="2.4" fill="#FDD17D" stroke="none" stroke-width="0"/>
+<circle cx="6" cy="16" r="2.4" fill="#FDD17D" stroke="none" stroke-width="0"/>
+<circle cx="18" cy="16" r="2.4" fill="#FDD17D" stroke="none" stroke-width="0"/>
+<rect x="-12" y="-19" width="24" height="24" rx="2" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-33" cy="-31" r="2.8" fill="#175582" stroke="none" stroke-width="0"/>
+<circle cx="-33" cy="31" r="2.8" fill="#175582" stroke="none" stroke-width="0"/>
+<circle cx="33" cy="-31" r="2.8" fill="#175582" stroke="none" stroke-width="0"/>
+<circle cx="33" cy="31" r="2.8" fill="#175582" stroke="none" stroke-width="0"/>
+<rect x="-7" y="39" width="14" height="9" rx="1" fill="#175582" stroke="none" stroke-width="0"/>
+<path d="M0,48 L0,58" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+</g>
+<rect x="1421" y="402" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="1434" y="417" width="106" height="133" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1553" y="444" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">M1  ·  Linearantrieb</text>
+<text x="1553" y="486" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">12 V am Motorausgang</text>
+<text x="1553" y="520" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Gelenkig am Träger befestigt</text>
+<g transform="translate(1487 484)">
+<g transform="rotate(-35)">
+<rect x="-50" y="-5" width="100" height="10" rx="2" fill="#98B4C0" stroke="#09264D" stroke-width="2"/>
+<rect x="-40" y="-14" width="54" height="28" rx="3" fill="#076D75" stroke="#09264D" stroke-width="3"/>
+<rect x="-40" y="-17" width="16" height="34" rx="3" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-51" cy="0" r="7" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+<circle cx="51" cy="0" r="7" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+</g>
+</g>
+<rect x="1421" y="599" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="1434" y="614" width="106" height="133" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1553" y="641" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">S3  ·  obere Endlage</text>
+<text x="1553" y="683" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Öffner sperrt „steiler“</text>
+<text x="1553" y="717" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Zweiter Kontakt meldet an D9</text>
+<g transform="translate(1487 681)">
+<rect x="-29" y="-11" width="58" height="57" rx="4" fill="#076D75" stroke="#09264D" stroke-width="2"/>
+<path d="M-15,5 L15,5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="-14" cy="5" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="14" cy="5" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-15,29 L15,29" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="-14" cy="29" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="14" cy="29" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-16,-12 L18,-40" stroke="#09264D" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="18" cy="-40" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+</g>
+<rect x="1421" y="796" width="456" height="163" rx="15" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<rect x="1434" y="811" width="106" height="133" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1553" y="838" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">S4  ·  untere Endlage</text>
+<text x="1553" y="880" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Öffner sperrt „flacher“</text>
+<text x="1553" y="914" fill="#09264D" font-size="22.4" font-weight="400" text-anchor="start">Zweiter Kontakt meldet an D10</text>
+<g transform="translate(1487 878)">
+<rect x="-29" y="-11" width="58" height="57" rx="4" fill="#076D75" stroke="#09264D" stroke-width="2"/>
+<path d="M-15,5 L15,5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="-14" cy="5" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="14" cy="5" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M-15,29 L15,29" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="-14" cy="29" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<circle cx="14" cy="29" r="4" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M16,-12 L-18,-40" stroke="#09264D" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="-18" cy="-40" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+</g>
+<rect x="629" y="392" width="662" height="577" rx="28" fill="#D9E7ED" stroke="#09264D" stroke-width="3"/>
+<rect x="647" y="410" width="626" height="541" rx="16" fill="#FFFFFF" stroke="#6E94AC" stroke-width="2"/>
+<circle cx="665" cy="427" r="7" fill="#FFFFFF" stroke="#6E94AC" stroke-width="2"/>
+<path d="M661,427 L669,427" stroke="#6E94AC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<circle cx="665" cy="934" r="7" fill="#FFFFFF" stroke="#6E94AC" stroke-width="2"/>
+<path d="M661,934 L669,934" stroke="#6E94AC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<circle cx="1255" cy="427" r="7" fill="#FFFFFF" stroke="#6E94AC" stroke-width="2"/>
+<path d="M1251,427 L1259,427" stroke="#6E94AC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<circle cx="1255" cy="934" r="7" fill="#FFFFFF" stroke="#6E94AC" stroke-width="2"/>
+<path d="M1251,934 L1259,934" stroke="#6E94AC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="961" y="452" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Feste Steuerbox  ·  GEOS-L 3030</text>
+<text x="961" y="484" fill="#175582" font-size="22" font-weight="400" text-anchor="middle">Wandmontage nahe der Drehachse</text>
+<rect x="680" y="509" width="272" height="124" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="816" y="546" fill="#09264D" font-size="26" font-weight="700" text-anchor="middle">G1  ·  Wandler</text>
+<text x="816" y="582" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">12 V auf 5 V</text>
+<text x="816" y="613" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">F2 im Eingang</text>
+<rect x="973" y="509" width="272" height="124" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1109" y="546" fill="#09264D" font-size="26" font-weight="700" text-anchor="middle">A2  ·  DRV8876</text>
+<text x="1109" y="582" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">12-V-Motorzweig</text>
+<text x="1109" y="613" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">F1 und Q1</text>
+<rect x="680" y="652" width="565" height="142" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<g transform="translate(755 724) scale(0.68)">
+<rect x="-66" y="-79" width="132" height="158" rx="13" fill="#136474" stroke="#09264D" stroke-width="4"/>
+<circle cx="-56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-62" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-62" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-41" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-41" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="-20" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="-20" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="1" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="1" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="22" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="22" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="43" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="43" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="-56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="-56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<circle cx="56" cy="64" r="6" fill="#FFD282" stroke="#09264D" stroke-width="1.3"/>
+<circle cx="56" cy="64" r="2.7" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-28" y="-87" width="56" height="35" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="-19" y="-87" width="38" height="10" rx="4" fill="#09264D" stroke="none" stroke-width="0"/>
+<rect x="-42" y="-23" width="84" height="86" rx="3" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<text x="0" y="11" fill="#09264D" font-size="21" font-weight="700" text-anchor="middle">XIAO</text>
+<text x="0" y="39" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">S3</text>
+<rect x="-39" y="-49" width="20" height="16" rx="3" fill="#FFFFFF" stroke="#09264D" stroke-width="1"/>
+<rect x="19" y="-49" width="20" height="16" rx="3" fill="#FFFFFF" stroke="#09264D" stroke-width="1"/>
+</g>
+<text x="833" y="695" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">A1  ·  XIAO ESP32-S3</text>
+<text x="833" y="733" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Handbetrieb und Automatik</text>
+<text x="833" y="768" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Versorgung über 5-V-USB</text>
+<rect x="680" y="814" width="565" height="105" rx="10" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="962" y="852" fill="#09264D" font-size="24" font-weight="700" text-anchor="middle">U1  ·  INA226 für Prüfstand reserviert</text>
+<text x="962" y="889" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">J2 und J3 bleiben im Außenbetrieb frei.</text>
+<path d="M499,484 L617.1,484" stroke="#B85C19" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M629,484 613.921,491.85 613.921,476.15 Z" fill="#B85C19" stroke="#B85C19" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="528" y="441" width="72" height="32" rx="8" fill="#B85C19" stroke="none" stroke-width="0"/>
+<text x="564" y="465" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W1</text>
+<path d="M499,681 L617.1,681" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M629,681 613.921,688.85 613.921,673.15 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="528" y="638" width="72" height="32" rx="8" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="564" y="662" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W5</text>
+<path d="M499,878 L617.1,878" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M629,878 613.921,885.85 613.921,870.15 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M629,878 L510.9,878" stroke="#076D75" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M499,878 514.079,870.15 514.079,885.85 Z" fill="#076D75" stroke="#076D75" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="528" y="835" width="72" height="32" rx="8" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="564" y="859" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W6</text>
+<path d="M1291,484 L1409.1,484" stroke="#B85C19" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1421,484 1405.921,491.85 1405.921,476.15 Z" fill="#B85C19" stroke="#B85C19" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1320" y="441" width="72" height="32" rx="8" fill="#B85C19" stroke="none" stroke-width="0"/>
+<text x="1356" y="465" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W2</text>
+<path d="M1291,681 L1409.1,681" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1421,681 1405.921,688.85 1405.921,673.15 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1421,681 L1302.9,681" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1291,681 1306.079,673.15 1306.079,688.85 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1320" y="638" width="72" height="32" rx="8" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1356" y="662" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W3</text>
+<path d="M1291,878 L1409.1,878" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1421,878 1405.921,885.85 1405.921,870.15 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1421,878 L1302.9,878" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M1291,878 1306.079,870.15 1306.079,885.85 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1320" y="835" width="72" height="32" rx="8" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1356" y="859" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">W4</text>
+<text x="960" y="1006" fill="#175582" font-size="24" font-weight="700" text-anchor="middle">W1–W6 bezeichnen Kabel. Die Pfeile zeigen die Funktion. Die Einführungen liegen unten an der Box.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">A03 ist die aktuelle Platine. A02 zeigt Gehäuse und Außenversorgung. Die Montageplatte und alle Durchführungen sind separat auszuwählen.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Übersichtsplan A02   ·   22.12.2026</text>
+</g>
+</svg>

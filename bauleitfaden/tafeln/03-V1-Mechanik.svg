@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Eine Rastung für vier feste Neigungen</title><desc id="desc">Wie lässt sich der Träger verstellen, ohne das Solarpanel selbst anzubohren? Technische Lerntafel 3 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V1 • MECHANISCHER AUFBAU    /    03 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Eine Rastung für vier feste Neigungen</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Wie lässt sich der Träger verstellen, ohne das Solarpanel selbst anzubohren?</text>
+<rect x="30" y="170" width="1024" height="546" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1033" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Prinzipskizze bei 50°</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Träger und feste Seitenwange</text>
+<rect x="48" y="246" width="988" height="450" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<rect x="123" y="630" width="811" height="33" rx="7" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<path d="M 289,629 L 289,569 L 360.907,337.383 A293 293 0 0 1 580.33,524.788 L 599,629 Z" fill="#BDDFED" stroke="#175582" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540.262,534.691 A252.0 252.0 0 0 0 353.084,377.63" fill="none" stroke="#175582" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M469.684,561.784 A176.4 176.4 0 0 0 338.659,451.841" fill="none" stroke="#175582" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<circle cx="523.238" cy="499" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="523.238" cy="499" r="4.4" fill="#076D75" stroke="none" stroke-width="0"/>
+<circle cx="391.189" cy="388.197" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="391.189" cy="388.197" r="4.4" fill="#076D75" stroke="none" stroke-width="0"/>
+<circle cx="406.179" cy="480.502" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="406.179" cy="480.502" r="4.4" fill="#076D75" stroke="none" stroke-width="0"/>
+<g transform="translate(305 625) rotate(-50)">
+<rect x="0" y="-13.5" width="421" height="27" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-36.45" width="412" height="21.87" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M52.778,-35.1 L52.778,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M98.556,-35.1 L98.556,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M144.333,-35.1 L144.333,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M190.111,-35.1 L190.111,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M235.889,-35.1 L235.889,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M281.667,-35.1 L281.667,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M327.444,-35.1 L327.444,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M373.222,-35.1 L373.222,-15.66" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="305" cy="625" r="18.9" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="305" cy="625" r="8.1" fill="#175582" stroke="none" stroke-width="0"/>
+<circle cx="418.388" cy="489.87" r="8" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="418.388" cy="489.87" r="3.52" fill="#076D75" stroke="none" stroke-width="0"/>
+<circle cx="466.982" cy="431.957" r="15" fill="#D31536" stroke="#09264D" stroke-width="2"/>
+<circle cx="466.982" cy="431.957" r="5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M392,625 A87 87 0 0 0 360.923,558.354" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="406" y="604" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">50°</text>
+<text x="71" y="279" fill="#076D75" font-size="21" font-weight="700" text-anchor="start">SÜDEN</text>
+<path d="M195.2,356 L205.4,356" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M190.216,374.6 L199.05,379.7" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M176.6,388.216 L181.7,397.05" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M158,393.2 L158,403.4" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M139.4,388.216 L134.3,397.05" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M125.784,374.6 L116.95,379.7" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M120.8,356 L110.6,356" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M125.784,337.4 L116.95,332.3" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M139.4,323.784 L134.3,314.95" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M158,318.8 L158,308.6" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M176.6,323.784 L181.7,314.95" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M190.216,337.4 L199.05,332.3" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="158" cy="356" r="30" fill="#FFCE53" stroke="#C6820E" stroke-width="3"/>
+<circle cx="149.6" cy="347.6" r="9.6" fill="#FFE79A" stroke="none" stroke-width="0"/>
+<path d="M201,381 L310.378,457.008" stroke="#D98506" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M319,463 304.121,461.096 312.027,449.719 Z" fill="#D98506" stroke="#D98506" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="624" y="300" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">Panel auf dem Träger</text>
+<path d="M611,306 L537,325" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="661" y="384" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">M6-Rastschraube</text>
+<path d="M646,390 L485.982,428.957" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="669" y="470" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">Feste Seitenwange</text>
+<path d="M649,475 L567,498" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="669" y="546" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">Grundplatte</text>
+<path d="M741,559 L777,626" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="70" y="573" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">Drehachse O</text>
+<path d="M208,579 L288,619" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<text x="542" y="688" fill="#175582" font-size="21" font-weight="700" text-anchor="middle">Drehachse von Ost nach West  ·  Der obere Rand steigt nach Norden.</text>
+<rect x="1078" y="170" width="812" height="546" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1116" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1116" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Entwurf</text>
+<text x="1158" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Bauteile für das Tischmodell</text>
+<path d="M1054,207 L1078,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1078" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1096" y="247" width="776" height="142" rx="11" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1116" y="281" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">1 Grundplatte und 1 Träger</text>
+<text x="1116" y="314" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Für die Passprobe Multiplexreste verwenden. Trägerbreite und</text>
+<text x="1116" y="345" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Befestigung am echten Panel abnehmen.</text>
+<rect x="1096" y="400" width="776" height="142" rx="11" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1116" y="434" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">2 Seitenwangen und 2 Schwenkarme</text>
+<text x="1116" y="467" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Die Wangen stehen fest. Beide Arme bewegen sich mit dem Träger</text>
+<text x="1116" y="498" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">um eine gemeinsame Achse.</text>
+<rect x="1096" y="553" width="776" height="142" rx="11" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1116" y="587" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">1 Achse und 2 Rastschrauben</text>
+<text x="1116" y="620" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Zwei M6-Schrauben, Scheiben und gesicherte Muttern vorsehen.</text>
+<text x="1116" y="651" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Das Panel über seine Halterung befestigen.</text>
+<rect x="30" y="738" width="1860" height="278" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="776" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="785" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="1869" y="784" fill="#175582" font-size="20" font-weight="700" text-anchor="end">V1</text>
+<text x="110" y="786" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Aufbau und Funktionsprobe</text>
+<rect x="48" y="813" width="436" height="184" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="65" y="849" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">Maße abnehmen</text>
+<text x="65" y="885" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Halter, Kabelausgang, Masse und</text>
+<text x="65" y="914" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">freien Schwenkraum von 30° bis 70°</text>
+<text x="65" y="943" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">erfassen.</text>
+<rect x="510" y="813" width="436" height="184" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="527" y="849" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">Wangen bohren</text>
+<text x="527" y="885" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Beide Teile deckungsgleich</text>
+<text x="527" y="914" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">aufspannen. Die Lochpunkte von Blatt</text>
+<text x="527" y="943" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">04 übertragen und entgraten.</text>
+<rect x="972" y="813" width="436" height="184" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="989" y="849" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">Sicher umstellen</text>
+<text x="989" y="885" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Träger abstützen, beide Schrauben</text>
+<text x="989" y="914" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">lösen und herausziehen. Neu</text>
+<text x="989" y="943" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">ausrichten und beidseitig sichern.</text>
+<rect x="1434" y="813" width="436" height="184" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1451" y="849" fill="#09264D" font-size="26" font-weight="700" text-anchor="start">Winkel prüfen</text>
+<text x="1451" y="885" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Neigung am Rahmen messen. Alle</text>
+<text x="1451" y="914" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Positionen auf Klemmung, Kollision</text>
+<text x="1451" y="943" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">und freien Kabelbogen prüfen.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q1, Q3  ·  Eigene Konstruktion für das Tischmodell  ·  Außenmontage erst nach Prüfung von Windlast, Untergrund und Befestigung.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Entwurf für den Tischversuch   ·   22.12.2026</text>
+</g>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Den Linearantrieb geometrisch auslegen</title><desc id="desc">Reicht der Hub des Motors für die Neigung von 30° bis 70°? Technische Lerntafel 7 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V3 • MECHATRONIK    /    07 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Den Linearantrieb geometrisch auslegen</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Reicht der Hub des Motors für die Neigung von 30° bis 70°?</text>
+<rect x="30" y="170" width="1076" height="570" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1085" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Beispiel bei 50°</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Seitliche Anordnung der Gelenke</text>
+<rect x="49" y="246" width="1038" height="471" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<rect x="93" y="619" width="950" height="25" rx="6" fill="url(#case)" stroke="#09264D" stroke-width="2"/>
+<g transform="translate(184 613) rotate(-50)">
+<rect x="0" y="-10.5" width="420" height="21" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-28.35" width="411" height="17.01" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M52.667,-27.3 L52.667,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M98.333,-27.3 L98.333,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M144,-27.3 L144,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M189.667,-27.3 L189.667,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M235.333,-27.3 L235.333,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M281,-27.3 L281,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M326.667,-27.3 L326.667,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M372.333,-27.3 L372.333,-12.18" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="184" cy="613" r="14.7" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="184" cy="613" r="6.3" fill="#175582" stroke="none" stroke-width="0"/>
+<g transform="translate(932.8000000000001 613) rotate(-161.9969284730827)">
+<rect x="0" y="-12" width="618.649" height="24" rx="7" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="27" y="-22" width="392" height="44" rx="7" fill="#338EA4" stroke="#09264D" stroke-width="3"/>
+<rect x="42" y="-30" width="86" height="60" rx="9" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="404" y="-25" width="19" height="50" rx="4" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+</g>
+<circle cx="344.44" cy="421.795" r="13" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="344.44" cy="421.795" r="5.72" fill="#076D75" stroke="none" stroke-width="0"/>
+<circle cx="932.8" cy="613" r="13" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="932.8" cy="613" r="5.72" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="145" y="599" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">O</text>
+<text x="951" y="599" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">A</text>
+<text x="364.44" y="404.795" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">B</text>
+<text x="241" y="370" fill="#09264D" font-size="24" font-weight="700" text-anchor="middle">OB = 80 mm</text>
+<path d="M265,383 L324.44,409.795" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="741" y="325" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">B bewegt sich mit dem Träger.</text>
+<text x="741" y="367" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">A und O bleiben auf derselben Höhe.</text>
+<text x="741" y="409" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">L = Abstand von Bolzenmitte zu Bolzenmitte</text>
+<path d="M703,425 L665,494" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M290,613 A106 106 0 0 0 252.135,531.799" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="313" y="576" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">50°</text>
+<path d="M184,644 L184,684" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M932.8,644 L932.8,684" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M509,671 L194.5,671" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M184,671 197.305,664.073 197.305,677.927 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M603,671 L922.3,671" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M932.8,671 919.495,677.927 919.495,664.073 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="558.4" y="682" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">240 mm</text>
+<text x="568" y="707" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">L(β) = √(240² + 80² − 2 · 240 · 80 · cos β) mm</text>
+<rect x="1130" y="170" width="760" height="570" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1168" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1168" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q14</text>
+<text x="1210" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Bolzenabstand und Hub</text>
+<path d="M1106,207 L1130,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1130" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1150" y="247" width="183" height="47" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1165" y="279.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="start">Winkel</text>
+<rect x="1336" y="247" width="240" height="47" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1457.5" y="279.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="middle">Länge L</text>
+<rect x="1579" y="247" width="286" height="47" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1723.5" y="279.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="middle">ab 30°</text>
+<rect x="1150" y="297" width="183" height="47" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1165" y="329.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">30°</text>
+<rect x="1336" y="297" width="240" height="47" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1457.5" y="329.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">175,3 mm</text>
+<rect x="1579" y="297" width="286" height="47" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1723.5" y="329.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">0,0 mm</text>
+<rect x="1150" y="347" width="183" height="47" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1165" y="379.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">50°</text>
+<rect x="1336" y="347" width="240" height="47" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1457.5" y="379.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">198,3 mm</text>
+<rect x="1579" y="347" width="286" height="47" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1723.5" y="379.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">22,9 mm</text>
+<rect x="1150" y="397" width="183" height="47" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1165" y="429.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">55°</text>
+<rect x="1336" y="397" width="240" height="47" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1457.5" y="429.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">204,9 mm</text>
+<rect x="1579" y="397" width="286" height="47" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1723.5" y="429.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">29,5 mm</text>
+<rect x="1150" y="447" width="183" height="47" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1165" y="479.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">70°</text>
+<rect x="1336" y="447" width="240" height="47" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1457.5" y="479.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">225,5 mm</text>
+<rect x="1579" y="447" width="286" height="47" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1723.5" y="479.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">50,2 mm</text>
+<text x="1156" y="542" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Beispielantrieb • Glideforce GF01</text>
+<text x="1156" y="585" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Pololu Nr. 4463 mit 12 V und 100 mm Hub. Einbaulänge 157 bis</text>
+<text x="1156" y="616" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">257 mm. Die vier Positionen liegen rechnerisch innerhalb des</text>
+<text x="1156" y="647" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Hubs.</text>
+<rect x="1150" y="675" width="720" height="45" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1510" y="704.76" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">Vor Bestellung Bauraum und Gelenkfreiheit prüfen.</text>
+<rect x="30" y="760" width="928" height="256" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="798" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="807" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="937" y="806" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Annahmen</text>
+<text x="110" y="808" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Kraftabschätzung bei 30°</text>
+<text x="55" y="864" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Bewegte Masse 0,60 kg, Schwerpunkt 100 mm von O. Gewichtsmoment 0,60 ·</text>
+<text x="55" y="894" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">9,81 · 0,10 · cos(30°) ≈ 0,51 Nm.</text>
+<text x="495" y="941" fill="#175582" font-size="29" font-weight="700" text-anchor="middle">0,51 Nm / 0,05475 m ≈ 9,3 N Antriebskraft</text>
+<text x="495" y="987" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">Ohne Reibung und Wind. Nennkraft des Beispiels 22 N.</text>
+<rect x="982" y="760" width="908" height="256" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1020" cy="798" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1020" y="807" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">4</text>
+<text x="1869" y="806" fill="#175582" font-size="20" font-weight="700" text-anchor="end">V1 → V3</text>
+<text x="1062" y="808" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Umbau mit abgestütztem Träger</text>
+<path d="M958,797 L982,797" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="982" cy="797" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1009" y="861" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Rastschrauben entfernen. Aktor zwischen den Wangen gelenkig und ohne</text>
+<text x="1009" y="892" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Seitenlast montieren. Die Kabel müssen frei bleiben.</text>
+<rect x="1000" y="949" width="871" height="48" rx="10" fill="#FCE4E7" stroke="none" stroke-width="0"/>
+<text x="1435.5" y="980.26" fill="#9D1631" font-size="22" font-weight="700" text-anchor="middle">Quetschstellen abdecken. Keine Außenfreigabe aus der Rechnung.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q14 Glideforce GF01-120510-1-66  ·  Geometrie und Lastannahmen sind Entwurfswerte. Als Abstand gilt jeweils die Bolzenmitte.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Entwurf für den Tischversuch   ·   22.12.2026</text>
+</g>
+</svg>

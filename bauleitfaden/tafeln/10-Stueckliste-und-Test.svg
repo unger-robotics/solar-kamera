@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Bauteile beschaffen und den Nutzen prüfen</title><desc id="desc">Welche Teile kommen je Stufe hinzu, und wann lohnt sich die nächste Ausbaustufe? Technische Lerntafel 10 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    WERKSTATT • ENTSCHEIDUNG    /    10 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Bauteile beschaffen und den Nutzen prüfen</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Welche Teile kommen je Stufe hinzu, und wann lohnt sich die nächste Ausbaustufe?</text>
+<rect x="30" y="170" width="1860" height="441" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Mengen in Stueckliste.csv</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Stückliste je Ausbaustufe</text>
+<rect x="49" y="248" width="137" height="54" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="64" y="283.94" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="start">Stufe</text>
+<rect x="189" y="248" width="967" height="54" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="204" y="283.94" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="start">Zusätzliche Bauteile und Hilfsmittel</text>
+<rect x="1159" y="248" width="709" height="54" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1174" y="283.94" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="start">Ziel der Erprobung</text>
+<rect x="49" y="305" width="137" height="54" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="64" y="340.94" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">V1</text>
+<rect x="189" y="305" width="967" height="54" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="204" y="340.94" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Platten, Schwenkarme, Drehachse, M6-Schrauben, Neigungsmesser</text>
+<rect x="1159" y="305" width="709" height="54" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1174" y="340.94" fill="#076D75" font-size="24" font-weight="700" text-anchor="start">Alle vier Winkel wiederholbar einstellen.</text>
+<rect x="49" y="362" width="137" height="54" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="64" y="397.94" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">V2</text>
+<rect x="189" y="362" width="967" height="54" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="204" y="397.94" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">XIAO ESP32-S3, ADXL345, INA226, 20 mΩ, Prüflast, USB-Kabel</text>
+<rect x="1159" y="362" width="709" height="54" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1174" y="397.94" fill="#076D75" font-size="24" font-weight="700" text-anchor="start">Messwerte mit Winkelmesser und Multimeter prüfen.</text>
+<rect x="49" y="419" width="137" height="54" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="64" y="454.94" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">V3</text>
+<rect x="189" y="419" width="967" height="54" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="204" y="454.94" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">12-V-Antrieb, Gelenke, Treiber, zwei Endschalter, Taster, Schutzteile</text>
+<rect x="1159" y="419" width="709" height="54" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1174" y="454.94" fill="#076D75" font-size="24" font-weight="700" text-anchor="start">Beide Endlagen, Laufrichtung und Abschaltung testen.</text>
+<rect x="49" y="476" width="137" height="54" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="64" y="511.94" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">V4</text>
+<rect x="189" y="476" width="967" height="54" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="204" y="511.94" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">WLAN-Zeit oder Echtzeituhr, Programm, zweiter Energiemesskanal</text>
+<rect x="1159" y="476" width="709" height="54" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1174" y="511.94" fill="#076D75" font-size="24" font-weight="700" text-anchor="start">Mehrertrag gegen den gesamten Eigenbedarf rechnen.</text>
+<rect x="49" y="551" width="1822" height="43" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="960" y="580.09" fill="#09264D" font-size="23" font-weight="700" text-anchor="middle">Werkstattbestand nutzen • XIAO ESP32-S3, PeakTech P 6222 und Fluke 175 einplanen, sofern für den Versuch verfügbar.</text>
+<rect x="30" y="633" width="885" height="383" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="671" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="680" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="894" y="679" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q19–20</text>
+<text x="110" y="681" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Werkzeuge für den Zuschnitt</text>
+<rect x="48" y="709" width="849" height="123" rx="11" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="68" y="743" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Gerade Schnitte</text>
+<text x="68" y="776" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Gerade Leiste mit zwei Zwingen fixieren. Abstand von der Fußplattenkante zum</text>
+<text x="68" y="807" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Blatt berücksichtigen. Probeschnitt im Reststück.</text>
+<rect x="48" y="845" width="849" height="152" rx="11" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="68" y="879" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">Kreise und Bohrungen</text>
+<text x="68" y="912" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Lochkreise mit dem Zirkel anreißen. Die Bohrschablone braucht keine runde</text>
+<text x="68" y="943" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Außenkante. Für einen Kreisschneider zuerst das genaue Bosch-Modell</text>
+<text x="68" y="974" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">prüfen.</text>
+<rect x="939" y="633" width="951" height="383" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="977" cy="671" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="977" y="680" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="1869" y="679" fill="#175582" font-size="20" font-weight="700" text-anchor="end">V2 gegen V4</text>
+<text x="1019" y="681" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Die Energiebilanz entscheidet</text>
+<path d="M915,671 L939,671" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="939" cy="671" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1414" y="748" fill="#175582" font-size="29" font-weight="700" text-anchor="middle">Netto = Mehrertrag − zusätzlicher Eigenbedarf</text>
+<text x="963" y="789" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Vergleich bei gleicher Last und Sonneneinstrahlung. Möglichst mit einem zweiten</text>
+<text x="963" y="820" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">identischen Panel bei 55° parallel messen.</text>
+<text x="963" y="885" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Beispiel pro Tag mit 0,40 Wh Mehrertrag und 0,60 Wh für Steuerung, Wandler und</text>
+<text x="963" y="915" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Motor ergibt −0,20 Wh.</text>
+<rect x="958" y="960" width="913" height="41" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1414.5" y="987.76" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">Bei dauerhaft negativer Bilanz bleibt die manuelle Einstellung sinnvoll.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q10–20  ·  Die Beispielbilanz ist frei gewählt. Für die Entscheidung zählen mehrere vergleichbare Tage und die Messunsicherheit.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Werkstattübersicht   ·   22.12.2026</text>
+</g>
+</svg>

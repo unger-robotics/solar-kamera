@@ -1,0 +1,39 @@
+Solar-A03  /  KiCad 10.0.8  /  Netz- und Fertigungsdatenvergleich
+Vorgabe A03, Schaltplan und Kupferpads
+
+OK   +3V3 A1.3V3 A2.PM J1.1 R1.1 R2.1 C1.1 R6.1 R7.1 R10.1 R11.1 R13.2 U1.6 TP1.1
+OK   GND A1.GND A2.GND A2.G2 C1.2 C2.2 C3.2 J1.2 J2.2 J3.2 J4.2 J6.4 J7.4 J8.3 R8.2 R9.2 R12.1 U1.1 U1.2 U1.7 TP2.1
+OK   SDA A1.D4 J1.3 R1.2 U1.4
+OK   SCL A1.D5 J1.4 R2.2 U1.5
+OK   LAB_IN J2.1 R3.1 U1.10
+OK   LAST_PLUS J3.1 R3.2 U1.8 U1.9
+OK   KEY_UP A1.D6 R4.2 R6.2
+OK   KEY_DN A1.D7 R5.2 R7.2
+OK   BTN_UP R4.1 J8.1
+OK   BTN_DN R5.1 J8.2
+OK   CMD_UP A1.D0 J6.1
+OK   CMD_DN A1.D1 J7.1
+OK   IN_UP A2.EN R8.1 J6.2
+OK   IN_DN A2.PH R9.1 J7.2
+OK   LIM_UP A1.D9 R10.2 J6.3
+OK   LIM_DN A1.D10 R11.2 J7.3
+OK   ENABLE A1.D3 A2.SLP R12.2
+OK   FAULT_N A1.D8 A2.FLT R13.1
+OK   VMOT_12V J4.1 A2.VIN C2.1 C3.1
+OK   MOT_A A2.OUT1 J5.1
+OK   MOT_B A2.OUT2 J5.2
+
+21 Signal- und Versorgungsnetze. Bewusst freie Anschlüsse getrennt geprüft.
+NC    A1.5V  A1.D2  A2.CS  A2.IMODE  A2.VM  A2.VREF  U1.3
+Leiterbahnbreiten [mm] [0.22, 0.25, 0.26, 0.27, 0.32, 0.34, 0.35, 0.36, 0.38, 0.4, 0.5, 0.95, 1.0, 1.1, 1.2]
+61 Durchkontaktierungen. Keine Bohrung in SMD-Pads.
+Excellon 118 Bohrungen [(0.4, 61), (0.8, 2), (1.05, 28), (1.3, 23), (3.2, 4)]
+Außenkontur in GM1 geschlossen, 100 × 90 mm. M3-Bohrbild 90 × 80 mm.
+OK   Solar-A03-F_Cu.gtl
+OK   Solar-A03-B_Cu.gbl
+OK   Solar-A03-F_Silkscreen.gto
+OK   Solar-A03-B_Silkscreen.gbo
+OK   Solar-A03-F_Mask.gts
+OK   Solar-A03-B_Mask.gbs
+OK   Solar-A03-Edge_Cuts.gm1
+Keine elektrische Messung am realen Aufbau. Kein Upload, keine Freigabe durch den Fertiger.

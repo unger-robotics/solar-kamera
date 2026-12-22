@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+
+# Mit make erzeugte PDFs der Notizen
+/*.pdf
+
+# Unterlagen Dritter, nur lokal (Quellen und SHA-256 in VEROEFFENTLICHUNG.md)
+/kamera/*.pdf
+/elektronik/Spelsberg-*.pdf
+/werkzeug/1403-SawGuide-Manual-v3.pdf
+/werkzeug/DE_Fraeszirkel_Manual.pdf
+
+# KiCad und FreeCAD: Sicherungen und persönliche Einstellungen
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.FCStd1
+*.FCBak
+
+# Teile der Satzvorlage, die dieses Projekt nicht braucht, nur lokal
+/latex/AMR-Dashboard-*
+/latex/AUFBEREITUNG-FUENF-FORMEN.md
+/latex/Makefile
+/latex/datum.py
+/latex/literatur.bib
+/latex/vorlage.tex
+/latex/wortzaehlung.py
+/latex/fonts/DejaVuSerif*.ttf
+/latex/fonts/JetBrainsMono-Medium.ttf
+/latex/fonts/Oswald-Bold.ttf
+/latex/fonts/Oswald-Medium.ttf

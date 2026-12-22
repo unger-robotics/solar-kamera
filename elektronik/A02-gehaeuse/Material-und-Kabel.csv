@@ -1,0 +1,23 @@
+﻿Anzahl;Position;Artikel / Ausführung;Preisbeispiel EUR;Bemerkung
+1;Hauptbox;GEOS-L 3030-18-o / 70043301;85,00;Feste Wandmontage außerhalb des Schwenkbereichs
+1;Montageplatte;GEOS MPI-3030 / 72000301;23,63;250 x 250 x 5 mm aus Isolierstoff
+1;Sensorbox;BOX4U PC 200600 5U / Conrad 2266359;5,49;IP66, 65 x 50 x 35 mm. Freiraum prüfen
+6;Hauptbox unten;Verschraubungen mit Dichtungen und Gegenmutter;;Je Kabel eine. KVR LG-MGM M12 22941201 oder M16 22941601 je nach Manteldurchmesser
+1;Sensorbox;Passende Kabelverschraubung;;Gegenmutter und Kabelbogen in der Box berücksichtigen
+1 optional;Druckausgleich;FIBOX GVPPA M12L / 7016700;;Einbau und Kompatibilität in der Gehäusewand prüfen
+1;Bedienstelle;Gehäuse mit S1 und S2 sowie Dichtungen;;Outdoor, Schließer. Wahl der Ausführung offen
+2;S3 und S4;Endschalter mit je zwei getrennten Öffnern;;Witterungsbeständig, geeignet für kleine Signalströme
+1;Tragschiene;TS 35 x 7,5 mm;;Länge ca. 104 mm im Modell. Klemmen und Endhalter berücksichtigen
+1;G1;MEAN WELL DDR-15G-5;;12 V auf 5 V, Lüftungsfreiräume beachten
+1;X7;USB-Versorgungsanschluss 5 V;;Passendes Kabel und Strombegrenzung
+1;G0;Geregelte 12-V-DC-Schutzkleinspannung;;Strombedarf des Gesamtaufbaus mit Motoranlauf prüfen
+1 Satz;F0 F1 F2;DC-Sicherungen und Halter;;Werte und Abschaltvermögen noch zu bestimmen
+1;Q0;Erreichbarer zweipoliger DC-Lasttrennschalter;;Vor W1, für den Einsatzort geeignete Ausführung
+1;Q1;DC-Trennschalter im Motorzweig;;Hinter F1 und vor J4, gemäß A03
+1 Satz;Einbau;Klemmen, Distanzhalter, Zugentlastungen, Befestigungsmaterial;;Passend zu Montageuntergrund und Leitungen
+1;W1;Zuleitung 2-adrig;;12 V und 0 V
+1;W2;Flexible Motorleitung 2-adrig;;OUT1, OUT2
+1;W3;Obere Endlage 4-adrig;;D0, IN1, D9, GND
+1;W4;Untere Endlage 4-adrig;;D1, IN2, D10, GND
+1;W5;Taster 3-adrig;;R4.1, R5.1, GND
+1;W6;Sensorleitung 4-adrig;;3V3, GND, SDA, SCL. Flexible Schleife, kurz halten

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Vom Solarpanel zur automatischen Nachführung</title><desc id="desc">Wie bleibt die Kamera versorgt, und welche Ausbaustufe bringt im Alltag einen Vorteil? Technische Lerntafel 1 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    PROJEKTÜBERBLICK • STANDORT BEI 51° N    /    01 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Vom Solarpanel zur automatischen Nachführung</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Wie bleibt die Kamera versorgt, und welche Ausbaustufe bringt im Alltag einen Vorteil?</text>
+<rect x="30" y="170" width="605" height="423" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="614" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q1–3</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Kamera und Panel</text>
+<rect x="48" y="246" width="569" height="208" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<path d="M142,293 L150.5,293" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M137.847,308.5 L145.208,312.75" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M126.5,319.847 L130.75,327.208" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M111,324 L111,332.5" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M95.5,319.847 L91.25,327.208" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M84.153,308.5 L76.792,312.75" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M80,293 L71.5,293" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M84.153,277.5 L76.792,273.25" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M95.5,266.153 L91.25,258.792" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M111,262 L111,253.5" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M126.5,266.153 L130.75,258.792" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M137.847,277.5 L145.208,273.25" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="111" cy="293" r="25" fill="#FFCE53" stroke="#C6820E" stroke-width="3"/>
+<circle cx="104" cy="286" r="8" fill="#FFE79A" stroke="none" stroke-width="0"/>
+<g transform="translate(265 347) scale(0.96)">
+<rect x="-13" y="15" width="26" height="70" rx="5" fill="#96BED1" stroke="#09264D" stroke-width="4"/>
+<path d="M-48,82 31,82 53,96 -26,96 Z" fill="#FFFFFF" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-86,-85 122,-85 81,62 -126,62 -126,51 Z" fill="#7CACC6" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="skewX(-16)">
+<rect x="-110" y="-90" width="220" height="142" rx="5" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+<rect x="-101" y="-81" width="202" height="124" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2"/>
+<path d="M-67.333,-81 L-67.333,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M-33.667,-81 L-33.667,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M0,-81 L0,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M33.667,-81 L33.667,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M67.333,-81 L67.333,43" stroke="#B4E9F7" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M-101,-39.667 L101,-39.667" stroke="#9ADDE9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-101,1.667 L101,1.667" stroke="#9ADDE9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-84,-80 L-84,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M-50.333,-80 L-50.333,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M-16.667,-80 L-16.667,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M17,-80 L17,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M50.667,-80 L50.667,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M84.333,-80 L84.333,42" stroke="#71A9BF" stroke-width="1" stroke-linecap="round" fill="none"/>
+</g>
+</g>
+<g transform="translate(487 365) scale(0.9)">
+<rect x="-55" y="-114" width="110" height="49" rx="10" fill="#B3DFEC" stroke="#09264D" stroke-width="4"/>
+<rect x="-71" y="-86" width="142" height="40" rx="10" fill="#FFFFFF" stroke="#09264D" stroke-width="4"/>
+<rect x="-88" y="-70" width="176" height="139" rx="44" fill="url(#case)" stroke="#09264D" stroke-width="4"/>
+<rect x="-68" y="-54" width="136" height="135" rx="48" fill="#194567" stroke="#09264D" stroke-width="4"/>
+<circle cx="0" cy="13" r="48" fill="#306489" stroke="#09264D" stroke-width="5"/>
+<circle cx="0" cy="13" r="35" fill="#0A2444" stroke="#78CED9" stroke-width="3"/>
+<circle cx="0" cy="13" r="21" fill="#041731" stroke="#447998" stroke-width="3"/>
+<circle cx="-10" cy="1" r="8" fill="#B6F5FF" stroke="none" stroke-width="0"/>
+<rect x="-62" y="-32" width="16" height="30" rx="7" fill="#FFF0B7" stroke="#09264D" stroke-width="2"/>
+<circle cx="-49" cy="43" r="5" fill="#87DBE8" stroke="none" stroke-width="0"/>
+<rect x="46" y="-32" width="16" height="30" rx="7" fill="#FFF0B7" stroke="#09264D" stroke-width="2"/>
+<circle cx="49" cy="43" r="5" fill="#87DBE8" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-69" r="4" fill="#076D75" stroke="none" stroke-width="0"/>
+</g>
+<path d="M 299,404 C 365,489 400,400 414,380" fill="none" stroke="#09264D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="333" y="492" fill="#09264D" font-size="30" font-weight="700" text-anchor="middle">IMOU AOV PT • 3K mit 5 MP</text>
+<text x="333" y="532" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">5 W Solarleistung  ·  10.000 mAh Akku</text>
+<text x="333" y="566" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">IP66  ·  Farbnachtsicht  ·  Gegensprechen</text>
+<rect x="659" y="170" width="605" height="423" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="697" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="697" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1243" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q1, Q4–6</text>
+<text x="739" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Verbindung und App</text>
+<path d="M635,207 L659,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="659" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="677" y="246" width="569" height="137" rx="11" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="697" y="280" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Eigene SIM-Karte</text>
+<text x="697" y="313" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">ALDI TALK mit 5G-Tarif kann LTE nutzen. Die</text>
+<text x="697" y="344" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Kombination mit der AOV PT ist vor Ort zu testen.</text>
+<rect x="677" y="394" width="569" height="131" rx="11" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="697" y="428" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">Imou Life auf dem iPhone</text>
+<text x="697" y="461" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Kamera per QR-Code hinzufügen. Imou Life HD</text>
+<text x="697" y="492" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">dient als Anzeige auf dem iPad.</text>
+<rect x="677" y="536" width="569" height="41" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="961.5" y="563.76" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">WLAN-Ausfall → LTE. Zurück per App.</text>
+<rect x="1288" y="170" width="602" height="423" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1326" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1326" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q1–3</text>
+<text x="1368" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Was noch zu prüfen ist</text>
+<path d="M1264,207 L1288,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1288" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1306" y="246" width="566" height="136" rx="11" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1326" y="280" fill="#09264D" font-size="27" font-weight="700" text-anchor="start">Schwenkbereich der Kamera</text>
+<text x="1326" y="313" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Je nach IMOU-Quelle 330° oder 340° horizontal</text>
+<text x="1326" y="344" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">und 90° vertikal. Das Objektiv sieht horizontal 76°.</text>
+<rect x="1306" y="392" width="566" height="135" rx="11" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1326" y="426" fill="#076D75" font-size="27" font-weight="700" text-anchor="start">Erkennung und Aufnahme</text>
+<text x="1326" y="459" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Personenerkennung ist belegt. Ein separater</text>
+<text x="1326" y="490" fill="#09264D" font-size="23" font-weight="400" text-anchor="start">Infrarot-Bewegungsmelder (PIR) bleibt offen.</text>
+<rect x="1306" y="536" width="566" height="41" rx="10" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1589" y="563.76" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">AOV ohne Ereignis ≈ 1 Bild je 2 s</text>
+<rect x="30" y="614" width="1860" height="402" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="652" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="661" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">4</text>
+<text x="1869" y="660" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Zuerst am Tisch erproben</text>
+<text x="110" y="662" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Die vier Ausbaustufen</text>
+<rect x="48" y="689" width="436" height="232" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="66" y="730" fill="#09264D" font-size="28" font-weight="700" text-anchor="start">V1   Neigung einstellen</text>
+<text x="66" y="773" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Die Halterung in vier Positionen von</text>
+<text x="66" y="804" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Hand verriegeln.</text>
+<text x="66" y="898" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">Spiel und Halt prüfen</text>
+<text x="467" y="898" fill="#175582" font-size="20" font-weight="700" text-anchor="end">03–04</text>
+<rect x="510" y="689" width="436" height="232" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="528" y="730" fill="#09264D" font-size="28" font-weight="700" text-anchor="start">V2   Leistung messen</text>
+<text x="528" y="773" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Panelwinkel, Spannung und Strom</text>
+<text x="528" y="804" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">gemeinsam erfassen.</text>
+<text x="528" y="898" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">Energie in Wh vergleichen</text>
+<text x="929" y="898" fill="#175582" font-size="20" font-weight="700" text-anchor="end">05–06</text>
+<path d="M484,711 L510,711" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="510" cy="711" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="972" y="689" width="436" height="232" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="990" y="730" fill="#09264D" font-size="28" font-weight="700" text-anchor="start">V3   Motor bewegen</text>
+<text x="990" y="773" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Rastbolzen ausbauen. Einen</text>
+<text x="990" y="804" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Spindelantrieb über Taster fahren.</text>
+<text x="990" y="898" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">Grenzschalter testen</text>
+<text x="1391" y="898" fill="#175582" font-size="20" font-weight="700" text-anchor="end">07–08</text>
+<path d="M946,711 L972,711" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="972" cy="711" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1434" y="689" width="436" height="232" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1452" y="730" fill="#09264D" font-size="28" font-weight="700" text-anchor="start">V4   Sonne berechnen</text>
+<text x="1452" y="773" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Den Zielwinkel aus Ort und Zeit</text>
+<text x="1452" y="804" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">bestimmen. Die Bewegung</text>
+<text x="1452" y="835" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">überwachen.</text>
+<text x="1452" y="898" fill="#076D75" font-size="23" font-weight="700" text-anchor="start">Nettoertrag auswerten</text>
+<text x="1853" y="898" fill="#175582" font-size="20" font-weight="700" text-anchor="end">09–10</text>
+<path d="M1408,711 L1434,711" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1434" cy="711" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="48" y="939" width="1824" height="60" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="960" y="977.58" fill="#09264D" font-size="26" font-weight="700" text-anchor="middle">Empfehlung für den Start • Originalhalterung ausprobieren, Schatten prüfen und den Akkustand über mehrere Tage beobachten.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q1–6 IMOU, ALDI TALK und Apple  ·  Quellen und Links im Begleitheft  ·  Kameraauswahl aus dem Gespräch</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Gespräch und Bauvorschlag   ·   22.12.2026</text>
+</g>
+</svg>

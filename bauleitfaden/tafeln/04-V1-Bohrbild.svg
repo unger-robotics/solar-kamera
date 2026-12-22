@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Rastbohrungen im Maßstab 1 ∶ 1</title><desc id="desc">Wo liegen die Bohrungsmittelpunkte, wenn O die gemeinsame Drehachse ist? Technische Lerntafel 4 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V1 • BOHRSCHABLONE    /    04 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Rastbohrungen im Maßstab 1 ∶ 1</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Wo liegen die Bohrungsmittelpunkte, wenn O die gemeinsame Drehachse ist?</text>
+<rect x="30" y="170" width="1044" height="846" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1053" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Alle Abstände in mm</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Feste Wange in Seitenansicht</text>
+<path d="M855.412,806.734 L868.363,805.601" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M836.836,749.829 L860.472,745.662" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M834.83,690.003 L847.387,686.638" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M806.654,637.189 L829.207,628.98" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M794.289,578.62 L806.071,573.126" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M757.371,531.5 L778.156,519.5" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M735.023,475.968 L745.672,468.512" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M690.484,435.975 L708.869,420.548" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M658.833,385.167 L668.025,375.975" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M608.025,353.516 L623.452,335.131" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M568.032,308.977 L575.488,298.328" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M512.5,286.629 L524.5,265.844" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M778,866 A600 600 0 0 0 292.485,277.024" fill="none" stroke="#0784A1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M598,866 A420 420 0 0 0 258.14,453.717" fill="none" stroke="#0784A1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M178,866 L697.615,566" stroke="#74A9C7" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="8 7"/>
+<circle cx="697.615" cy="566" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.4"/>
+<path d="M670.615,566 L724.615,566" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<path d="M697.615,539 L697.615,593" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<text x="730.615" y="574" fill="#076D75" font-size="31" font-weight="700" text-anchor="start">30°</text>
+<path d="M178,866 L563.673,406.373" stroke="#74A9C7" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="8 7"/>
+<circle cx="563.673" cy="406.373" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.4"/>
+<path d="M536.673,406.373 L590.673,406.373" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<path d="M563.673,379.373 L563.673,433.373" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<text x="596.673" y="414.373" fill="#076D75" font-size="31" font-weight="700" text-anchor="start">50°</text>
+<path d="M178,866 L418.902,521.956" stroke="#74A9C7" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="8 7"/>
+<circle cx="418.902" cy="521.956" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.4"/>
+<path d="M391.902,521.956 L445.902,521.956" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<path d="M418.902,494.956 L418.902,548.956" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<path d="M397.902,502.956 L343.902,456.956" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="339.902" y="456.956" fill="#076D75" font-size="31" font-weight="700" text-anchor="end">55°</text>
+<path d="M178,866 L383.212,302.184" stroke="#74A9C7" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="8 7"/>
+<circle cx="383.212" cy="302.184" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.4"/>
+<path d="M356.212,302.184 L410.212,302.184" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<path d="M383.212,275.184 L383.212,329.184" stroke="#D31536" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+<text x="416.212" y="310.184" fill="#076D75" font-size="31" font-weight="700" text-anchor="start">70°</text>
+<path d="M132,866 L996.5,866" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M1007,866 993.695,872.927 993.695,859.073 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178,911 L178,264.5" stroke="#175582" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M178,254 184.927,267.305 171.073,267.305 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="109" y="285" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">y ↑</text>
+<text x="1014" y="909" fill="#175582" font-size="22" font-weight="700" text-anchor="end">x nach Norden</text>
+<circle cx="178" cy="866" r="12" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<path d="M159,866 L197,866" stroke="#D31536" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M178,847 L178,885" stroke="#D31536" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="155" y="910" fill="#09264D" font-size="27" font-weight="700" text-anchor="end">O</text>
+<text x="605" y="792" fill="#076D75" font-size="22" font-weight="700" text-anchor="start">R 70</text>
+<path d="M604,796 L592,808" stroke="#0784A1" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="792" y="769" fill="#076D75" font-size="22" font-weight="700" text-anchor="start">R 100</text>
+<rect x="810" y="273" width="236" height="215" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="928" y="312" fill="#09264D" font-size="25" font-weight="700" text-anchor="middle">Rastloch</text>
+<text x="928" y="353" fill="#09264D" font-size="29" font-weight="700" text-anchor="middle">Ø 6,5 mm</text>
+<text x="829" y="395" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">Das Achsloch O</text>
+<text x="829" y="422" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">richtet sich nach</text>
+<text x="829" y="449" fill="#09264D" font-size="22" font-weight="400" text-anchor="start">dem Lager.</text>
+<path d="M178,963 L778,963" stroke="#09264D" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M178,963 L178,939" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M238,963 L238,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M298,963 L298,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M358,963 L358,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M418,963 L418,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M478,963 L478,939" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M538,963 L538,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M598,963 L598,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M658,963 L658,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M718,963 L718,949" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M778,963 L778,939" stroke="#09264D" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="478" y="995" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">100 mm Kontrollstrecke</text>
+<rect x="1098" y="170" width="792" height="457" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1136" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1136" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">mm</text>
+<text x="1178" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Koordinaten ab O</text>
+<path d="M1074,207 L1098,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1098" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1116" y="247" width="162" height="51" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1131" y="281.75" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="start">Winkel β</text>
+<rect x="1281" y="247" width="161" height="51" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1363" y="281.75" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle">Radius r</text>
+<rect x="1445" y="247" width="212" height="51" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1552.5" y="281.75" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle">x</text>
+<rect x="1660" y="247" width="209" height="51" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1766" y="281.75" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle">y</text>
+<rect x="1116" y="301" width="162" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1131" y="335.75" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">30°</text>
+<rect x="1281" y="301" width="161" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1363" y="335.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">100</text>
+<rect x="1445" y="301" width="212" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1552.5" y="335.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">86,60</text>
+<rect x="1660" y="301" width="209" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1766" y="335.75" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">50,00</text>
+<rect x="1116" y="355" width="162" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1131" y="389.75" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">50°</text>
+<rect x="1281" y="355" width="161" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1363" y="389.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">100</text>
+<rect x="1445" y="355" width="212" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1552.5" y="389.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">64,28</text>
+<rect x="1660" y="355" width="209" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1766" y="389.75" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">76,60</text>
+<rect x="1116" y="409" width="162" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1131" y="443.75" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">55°</text>
+<rect x="1281" y="409" width="161" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1363" y="443.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">70</text>
+<rect x="1445" y="409" width="212" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1552.5" y="443.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">40,15</text>
+<rect x="1660" y="409" width="209" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1766" y="443.75" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">57,34</text>
+<rect x="1116" y="463" width="162" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1131" y="497.75" fill="#09264D" font-size="25" font-weight="700" text-anchor="start">70°</text>
+<rect x="1281" y="463" width="161" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1363" y="497.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">100</text>
+<rect x="1445" y="463" width="212" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1552.5" y="497.75" fill="#09264D" font-size="25" font-weight="400" text-anchor="middle">34,20</text>
+<rect x="1660" y="463" width="209" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1766" y="497.75" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">93,97</text>
+<text x="1494" y="561" fill="#09264D" font-size="29" font-weight="700" text-anchor="middle">x = r · cos(β)       y = r · sin(β)</text>
+<text x="1494" y="603" fill="#175582" font-size="22" font-weight="400" text-anchor="middle">R 70 trennt die eng benachbarten Positionen 50° und 55°.</text>
+<rect x="1098" y="646" width="792" height="370" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1136" cy="684" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1136" y="693" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="1869" y="692" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Gegenbohrungen</text>
+<text x="1178" y="694" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Beweglicher Arm</text>
+<rect x="1117" y="723" width="754" height="112" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<path d="M1181,777 L1835,777" stroke="#6DA1BA" stroke-width="17" stroke-linecap="round" fill="none"/>
+<circle cx="1181" cy="777" r="10" fill="#FFFFFF" stroke="#09264D" stroke-width="2.5"/>
+<circle cx="1181" cy="777" r="4.4" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1181" y="821" fill="#09264D" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<circle cx="1601" cy="777" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.3"/>
+<path d="M1579,777 L1623,777" stroke="#D31536" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<path d="M1601,753 L1601,801" stroke="#D31536" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<text x="1601" y="821" fill="#09264D" font-size="21" font-weight="700" text-anchor="middle">70 mm</text>
+<circle cx="1781" cy="777" r="19.5" fill="#FFFFFF" stroke="#09264D" stroke-width="2.3"/>
+<path d="M1759,777 L1803,777" stroke="#D31536" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<path d="M1781,753 L1781,801" stroke="#D31536" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<text x="1781" y="821" fill="#09264D" font-size="21" font-weight="700" text-anchor="middle">100 mm</text>
+<text x="1121" y="875" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Auf der Armachse bei 70 und 100 mm je ein Loch Ø 6,5 mm setzen.</text>
+<text x="1121" y="906" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Für 55° das innere Loch verwenden.</text>
+<rect x="1117" y="938" width="754" height="60" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1494" y="975.92" fill="#09264D" font-size="24" font-weight="700" text-anchor="middle">A3 quer • 100 % drucken und 100 mm nachmessen.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Bohrbild für die Passprobe  ·  Blattgröße 320 × 180 mm  ·  Nur Lochzentren übertragen. Kein Zuschnitt und kein Nachweis der Tragfähigkeit.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Druckmaß prüfen   ·   22.12.2026</text>
+</g>
+</svg>

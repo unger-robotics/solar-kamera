@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Richtung wählen und die Bewegung begrenzen</title><desc id="desc">Wie stoppt der Antrieb, wenn ein Endschalter öffnet oder ein Messwert ausfällt? Technische Lerntafel 8 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V3 • MOTORSTEUERUNG    /    08 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Richtung wählen und die Bewegung begrenzen</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Wie stoppt der Antrieb, wenn ein Endschalter öffnet oder ein Messwert ausfällt?</text>
+<rect x="30" y="170" width="1178" height="570" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1187" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q10, Q14–15</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Steuerpfad mit getrennten Richtungssignalen</text>
+<rect x="48" y="246" width="1142" height="475" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<rect x="75" y="308" width="250" height="300" rx="12" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<text x="200" y="350" fill="#09264D" font-size="25" font-weight="700" text-anchor="middle">XIAO ESP32-S3</text>
+<text x="200" y="381" fill="#09264D" font-size="21" font-weight="400" text-anchor="middle">USB-Versorgung</text>
+<rect x="724" y="308" width="236" height="300" rx="12" fill="#FFFFFF" stroke="#175582" stroke-width="3"/>
+<text x="842" y="349" fill="#09264D" font-size="27" font-weight="700" text-anchor="middle">DRV8876</text>
+<text x="842" y="382" fill="#09264D" font-size="21" font-weight="400" text-anchor="middle">Pololu Nr. 4036</text>
+<text x="303" y="438" fill="#09264D" font-size="22" font-weight="700" text-anchor="end">D0 / GPIO1</text>
+<text x="744" y="438" fill="#09264D" font-size="22" font-weight="700" text-anchor="start">IN1</text>
+<path d="M325,430 L483,430" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M483,430 L534,430" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="483" cy="430" r="6" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+<circle cx="534" cy="430" r="6" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+<path d="M510,419 L510,428" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="510" y="412" fill="#076D75" font-size="20" font-weight="700" text-anchor="middle">oben • 73°</text>
+<path d="M540,430 L713.9,430" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M723,430 711.469,436.003 711.469,423.997 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="303" y="508" fill="#09264D" font-size="22" font-weight="700" text-anchor="end">D1 / GPIO2</text>
+<text x="744" y="508" fill="#09264D" font-size="22" font-weight="700" text-anchor="start">IN2</text>
+<path d="M325,500 L483,500" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M483,500 L534,500" stroke="#175582" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="483" cy="500" r="6" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+<circle cx="534" cy="500" r="6" fill="#FFFFFF" stroke="#09264D" stroke-width="2"/>
+<path d="M510,489 L510,498" stroke="#175582" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="510" y="482" fill="#076D75" font-size="20" font-weight="700" text-anchor="middle">unten • 27°</text>
+<path d="M540,500 L713.9,500" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M723,500 711.469,506.003 711.469,493.997 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="303" y="576" fill="#09264D" font-size="22" font-weight="700" text-anchor="end">D3 / GPIO4</text>
+<text x="744" y="576" fill="#09264D" font-size="22" font-weight="700" text-anchor="start">SLEEP</text>
+<path d="M325,568 L713.9,568" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M723,568 711.469,574.003 711.469,561.997 Z" fill="#175582" stroke="#175582" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="511" y="555" fill="#175582" font-size="21" font-weight="400" text-anchor="middle">Freigabe</text>
+<text x="837" y="283" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">PMODE an 3,3 V</text>
+<path d="M837,290 L837,308" stroke="#0784A1" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="943" y="431" fill="#09264D" font-size="19" font-weight="700" text-anchor="end">OUT1</text>
+<path d="M960,424 L1094,424" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1094,424 L1094,462" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="943" y="509" fill="#09264D" font-size="19" font-weight="700" text-anchor="end">OUT2</text>
+<path d="M960,502 L1094,502" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M1094,502 L1094,462" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="1094" cy="463" r="41" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<text x="1094" y="476" fill="#09264D" font-size="34" font-weight="700" text-anchor="middle">M</text>
+<text x="1094" y="545" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">12 V</text>
+<rect x="75" y="633" width="1085" height="65" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="617" y="674" fill="#09264D" font-size="25" font-weight="700" text-anchor="middle">12-V-Netzteil → Sicherung → DC-Trennschalter → VIN am Treiber</text>
+<rect x="1232" y="170" width="658" height="570" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1270" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1270" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">V3</text>
+<text x="1312" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Anschlüsse ergänzen</text>
+<path d="M1208,207 L1232,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1232" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1257" y="275" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">XIAO und Treiber an gemeinsamer Masse. Eingänge</text>
+<text x="1257" y="306" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">IN1, IN2 und SLEEP jeweils mit 10 kΩ nach GND</text>
+<text x="1257" y="337" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">sichern.</text>
+<text x="1257" y="405" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Je Endlage einen Öffner in die Steuerleitung setzen. Ein</text>
+<text x="1257" y="436" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">zweiter Öffner meldet den Zustand an D9 bzw. D10 mit</text>
+<text x="1257" y="467" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Pull-up nach 3,3 V.</text>
+<text x="1257" y="561" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">FAULT an D8 mit 10 kΩ nach 3,3 V. LOW bedeutet</text>
+<text x="1257" y="592" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Fehler. Das Board startet mit SLEEP = LOW.</text>
+<rect x="1250" y="665" width="621" height="52" rx="10" fill="#FCE4E7" stroke="none" stroke-width="0"/>
+<text x="1560.5" y="698.59" fill="#9D1631" font-size="23" font-weight="700" text-anchor="middle">12 V nur an den Motorzweig anschließen.</text>
+<rect x="30" y="760" width="875" height="256" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="798" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="807" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="884" y="806" fill="#175582" font-size="20" font-weight="700" text-anchor="end">IN1 / IN2</text>
+<text x="110" y="808" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Ansteuern und testen</text>
+<rect x="49" y="831" width="142" height="39" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="121.5" y="858.82" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">IN1</text>
+<rect x="194" y="831" width="142" height="39" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="266.5" y="858.82" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">IN2</text>
+<rect x="339" y="831" width="542" height="39" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="611.5" y="858.82" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">Funktion nach Polungstest</text>
+<rect x="49" y="873" width="142" height="39" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="121.5" y="900.82" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">1</text>
+<rect x="194" y="873" width="142" height="39" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="266.5" y="900.82" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">0</text>
+<rect x="339" y="873" width="542" height="39" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="611.5" y="900.82" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">Steiler • ausfahren</text>
+<rect x="49" y="915" width="142" height="39" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="121.5" y="942.82" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<rect x="194" y="915" width="142" height="39" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="266.5" y="942.82" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">1</text>
+<rect x="339" y="915" width="542" height="39" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="611.5" y="942.82" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">Flacher • einfahren</text>
+<rect x="49" y="957" width="142" height="39" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="121.5" y="984.82" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">0</text>
+<rect x="194" y="957" width="142" height="39" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="266.5" y="984.82" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">0</text>
+<rect x="339" y="957" width="542" height="39" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="611.5" y="984.82" fill="#076D75" font-size="22" font-weight="700" text-anchor="middle">Ausgänge hochohmig</text>
+<rect x="929" y="760" width="961" height="256" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="967" cy="798" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="967" y="807" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">4</text>
+<text x="1869" y="806" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q15, Q18</text>
+<text x="1009" y="808" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Stopp vor dem mechanischen Anschlag</text>
+<path d="M905,797 L929,797" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="929" cy="797" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="954" y="864" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Sollbereich 30° bis 70°. Öffner bei 27° und 73° zunächst von Hand prüfen. Nachlauf</text>
+<text x="954" y="895" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">messen und mechanische Anschläge dahinter vorsehen.</text>
+<rect x="947" y="949" width="924" height="48" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1409" y="980.59" fill="#09264D" font-size="23" font-weight="700" text-anchor="middle">Bei Fehler verriegeln, Antrieb trennen und die Ursache prüfen.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q10, Q14–15 und Q18  ·  Funktionsplan für den Tischversuch  ·  Schutzmaßnahmen und Schalterabstände am Aufbau validieren.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Entwurf für den Tischversuch   ·   22.12.2026</text>
+</g>
+</svg>

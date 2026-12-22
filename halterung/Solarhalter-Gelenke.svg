@@ -1,0 +1,111 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto"><title>Wie verändert sich die Länge des Antriebs?</title><g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#F4F8FA" stroke="none" stroke-width="2"/>
+<text x="51" y="48" text-anchor="start" font-size="22" fill="#006D72" font-weight="700">IMOU AOV PT     /     SOLARHALTER      •      STANDORT BEI 51° N</text>
+<text x="1869" y="48" text-anchor="end" font-size="22" fill="#3E5971" font-weight="700">ENTWURF A01     /     02    VON    02</text>
+<text x="48" y="109" text-anchor="start" font-size="50" fill="#0D2C49" font-weight="700">Wie verändert sich die Länge des Antriebs?</text>
+<text x="1869" y="105" text-anchor="end" font-size="24" fill="#3E5971" font-weight="400">Gelenkmitten in mm    /    Seitenansicht von Osten</text>
+<rect x="48" y="145" width="1120" height="842" rx="16" fill="#FFFFFF" stroke="#B9D2DA" stroke-width="2"/>
+<rect x="1192" y="145" width="680" height="842" rx="16" fill="#FFFFFF" stroke="#B9D2DA" stroke-width="2"/>
+<text x="79" y="202" text-anchor="start" font-size="32" fill="#0D2C49" font-weight="700">Geometrie bei 50°</text>
+<text x="1135" y="201" text-anchor="end" font-size="23" fill="#3E5971" font-weight="400">Prinzipskizze ohne Wangen</text>
+<text x="1226" y="202" text-anchor="start" font-size="32" fill="#0D2C49" font-weight="700">Werte aus dem 3D-Modell</text>
+<rect x="109.24000000000001" y="823.04" width="1017.12" height="46.800000000000004" rx="6" fill="#B6CFDC" stroke="none" stroke-width="2"/>
+<rect x="131.07999999999998" y="869.84" width="62.400000000000006" height="24.96" rx="4" fill="#0D2C49" stroke="none" stroke-width="2"/>
+<rect x="1039.0" y="869.84" width="62.400000000000006" height="24.96" rx="4" fill="#0D2C49" stroke="none" stroke-width="2"/>
+<line x1="259.0" y1="692.0" x2="675.1078860103471" y2="451.76000000000005" stroke="#7B9BAE" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="475.1599407845959" cy="567.2" r="6" fill="#FFFFFF" stroke="#7B9BAE" stroke-width="2"/>
+<text x="685.1078860103471" y="455.76000000000005" text-anchor="start" font-size="23" fill="#3E5971" font-weight="700">30°</text>
+<line x1="259.0" y1="692.0" x2="423.33383846511737" y2="240.49648956478677" stroke="#7B9BAE" stroke-width="2" stroke-dasharray="8 8"/>
+<circle cx="344.36822777408696" cy="457.4527218518373" r="6" fill="#FFFFFF" stroke="#7B9BAE" stroke-width="2"/>
+<text x="353.33383846511737" y="244.49648956478677" text-anchor="start" font-size="23" fill="#3E5971" font-weight="700">70°</text>
+<rect x="981.8000000000001" y="677" width="52" height="146.04" rx="6" fill="#3E5971" stroke="none" stroke-width="2"/>
+<rect x="948.8000000000001" y="807.04" width="118" height="16" rx="3" fill="#0D2C49" stroke="none" stroke-width="2"/>
+<line x1="259.0" y1="692.0" x2="1007.8000000000001" y2="692.0" stroke="#859FAE" stroke-width="2" stroke-dasharray="9 8"/>
+<g transform="translate(236.93952923555796 718.2906452878433) rotate(-50.0)">
+<rect x="0" y="-7.5" width="477.35999999999996" height="15" rx="4" fill="#ECA451" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(179.9626826551181 674.5542650792685) rotate(-49.99999999999999)">
+<rect x="0" y="-10.0" width="546.0" height="20" rx="4" fill="#7799A9" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(160.92490409554438 634.1424476551952) rotate(-50.0)">
+<rect x="0" y="-19.5" width="511.3680000000001" height="39" rx="4" fill="#0D2C49" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(144.1944934578259 620.1039662596412) rotate(-50.0)">
+<rect x="0" y="-2.5" width="511.3680000000001" height="5" rx="4" fill="#67B5CC" stroke="none" stroke-width="2"/>
+</g>
+<line x1="374.0286727896672" y1="462.69085749528506" x2="419.43978737776024" y2="500.7953069975031" stroke="#ECA451" stroke-width="31" stroke-dasharray="none"/>
+<g transform="translate(419.43978737776024 500.7953069975031) rotate(18.003071526917314)">
+<rect x="0" y="-11.5" width="618.6493145741506" height="23" rx="4" fill="#A5BDCA" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(972.4983872426657 680.5277184198502) rotate(-161.9969284730827)">
+<rect x="0" y="-27.0" width="389.74906818171485" height="54" rx="4" fill="#006D72" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(966.6147851164433 678.6156714898252) rotate(-161.99692847308268)">
+<rect x="0" y="-33.5" width="105.17038347760564" height="67" rx="4" fill="#0D2C49" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(625.3658617955441 567.716949548377) rotate(-161.9969284730827)">
+<rect x="0" y="-29.5" width="24.745972582965905" height="59" rx="4" fill="#0D2C49" stroke="none" stroke-width="2"/>
+</g>
+<circle cx="259.0" cy="692.0" r="15" fill="#FFFFFF" stroke="#0D2C49" stroke-width="4"/>
+<circle cx="259.0" cy="692.0" r="6" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="219.0" y="704.0" text-anchor="start" font-size="30" fill="#0D2C49" font-weight="700">O</text>
+<circle cx="1007.8000000000001" cy="692.0" r="15" fill="#FFFFFF" stroke="#0D2C49" stroke-width="4"/>
+<circle cx="1007.8000000000001" cy="692.0" r="6" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="1041.8000000000002" y="677.0" text-anchor="start" font-size="30" fill="#0D2C49" font-weight="700">A</text>
+<circle cx="419.43978737776024" cy="500.7953069975031" r="15" fill="#FFFFFF" stroke="#0D2C49" stroke-width="4"/>
+<circle cx="419.43978737776024" cy="500.7953069975031" r="6" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="436.43978737776024" y="475.7953069975031" text-anchor="start" font-size="30" fill="#0D2C49" font-weight="700">B</text>
+<path d="M 365 692 A 106 106 0 0 0 327.1354866267732 610.7992890293883" fill="none" stroke="#006D72" stroke-width="3"/>
+<text x="362" y="660" text-anchor="start" font-size="26" fill="#006D72" font-weight="700">50°</text>
+<text x="102" y="401" text-anchor="start" font-size="25" fill="#0D2C49" font-weight="700">OB = 80 mm</text>
+<line x1="190" y1="414" x2="347.2418830577681" y2="586.8374188486267" stroke="#0D2C49" stroke-width="2" stroke-dasharray="none"/>
+<text x="818" y="512" text-anchor="start" font-size="25" fill="#006D72" font-weight="700">AB = 198,3 mm</text>
+<line x1="884" y1="523" x2="819.5247319608833" y2="630.8144982392009" stroke="#0D2C49" stroke-width="2" stroke-dasharray="none"/>
+<line x1="259" y1="717" x2="259" y2="918" stroke="#3E5971" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="1007.8000000000001" y1="717" x2="1007.8000000000001" y2="918" stroke="#3E5971" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="259" y1="909" x2="1007.8000000000001" y2="909" stroke="#0D2C49" stroke-width="2" stroke-dasharray="none"/>
+<path d="M 259 909 l 15 -6 v 12 Z" fill="#0D2C49"/>
+<path d="M 1007.8000000000001 909 l -15 -6 v 12 Z" fill="#0D2C49"/>
+<rect x="535.4000000000001" y="889" width="196" height="38" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="633.4000000000001" y="917" text-anchor="middle" font-size="24" fill="#0D2C49" font-weight="700">OA = 240 mm</text>
+<text x="80" y="962" text-anchor="start" font-size="22" fill="#3E5971" font-weight="400">Süden links    •    O und A liegen 42 mm über der Grundplatte.</text>
+<rect x="1223" y="237" width="618" height="55" rx="5" fill="#0D2C49" stroke="none" stroke-width="2"/>
+<text x="1249" y="273" text-anchor="start" font-size="23" fill="#FFFFFF" font-weight="700">Neigung</text>
+<text x="1471" y="273" text-anchor="start" font-size="23" fill="#FFFFFF" font-weight="700">Länge AB</text>
+<text x="1684" y="273" text-anchor="start" font-size="23" fill="#FFFFFF" font-weight="700">Weg ab 30°</text>
+<rect x="1223" y="296" width="618" height="55" rx="5" fill="#ECF4F8" stroke="none" stroke-width="2"/>
+<text x="1249" y="332" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">30°</text>
+<text x="1471" y="332" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">175,3 mm</text>
+<text x="1684" y="332" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">0,0 mm</text>
+<rect x="1223" y="355" width="618" height="55" rx="5" fill="#DBF2ED" stroke="none" stroke-width="2"/>
+<text x="1249" y="391" text-anchor="start" font-size="23" fill="#006D72" font-weight="700">50°</text>
+<text x="1471" y="391" text-anchor="start" font-size="23" fill="#006D72" font-weight="700">198,3 mm</text>
+<text x="1684" y="391" text-anchor="start" font-size="23" fill="#006D72" font-weight="700">22,9 mm</text>
+<rect x="1223" y="414" width="618" height="55" rx="5" fill="#ECF4F8" stroke="none" stroke-width="2"/>
+<text x="1249" y="450" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">55°</text>
+<text x="1471" y="450" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">204,9 mm</text>
+<text x="1684" y="450" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">29,5 mm</text>
+<rect x="1223" y="473" width="618" height="55" rx="5" fill="#ECF4F8" stroke="none" stroke-width="2"/>
+<text x="1249" y="509" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">70°</text>
+<text x="1471" y="509" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">225,5 mm</text>
+<text x="1684" y="509" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">50,2 mm</text>
+<text x="1226" y="590" text-anchor="start" font-size="28" fill="#0D2C49" font-weight="700">Einstellung in FreeCAD</text>
+<circle cx="1243" cy="629" r="16" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="1243" y="636" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">1</text>
+<text x="1277" y="636" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">„00 • Einstellung“ im Modellbaum wählen.</text>
+<text x="1277" y="667" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">Unter „Daten“ den Winkel „Neigung“ ändern.</text>
+<circle cx="1243" cy="720" r="16" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="1243" y="727" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">2</text>
+<text x="1277" y="727" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">V1 verwendet die vier Rastwinkel. V3 lässt sich</text>
+<text x="1277" y="758" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">zwischen 30° und 70° stufenlos einstellen.</text>
+<circle cx="1243" cy="811" r="16" fill="#006D72" stroke="none" stroke-width="2"/>
+<text x="1243" y="818" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">3</text>
+<text x="1277" y="818" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">Der eingezeichnete Aktor ist vereinfacht.</text>
+<text x="1277" y="849" text-anchor="start" font-size="23" fill="#0D2C49" font-weight="400">Gelenke und Einbauraum am Original prüfen.</text>
+<rect x="1223" y="892" width="618" height="70" rx="8" fill="#FFF0D7" stroke="none" stroke-width="2"/>
+<text x="1241" y="921" text-anchor="start" font-size="22" fill="#0D2C49" font-weight="700">Vor dem Ankuppeln den Träger abstützen</text>
+<text x="1241" y="948" text-anchor="start" font-size="22" fill="#0D2C49" font-weight="700">und beide Rastschrauben entfernen.</text>
+<line x1="48" y1="1011" x2="1872" y2="1011" stroke="#B9D2DA" stroke-width="2" stroke-dasharray="none"/>
+<text x="49" y="1051" text-anchor="start" font-size="21" fill="#3E5971" font-weight="400">Geometrie für den Tischversuch    •    Panelaufnahme, Anschläge und Windlast vor einer Außenmontage klären.</text>
+<text x="1871" y="1051" text-anchor="end" font-size="21" fill="#006D72" font-weight="700">FreeCAD 1.0     /     22.12.2026</text>
+</g></svg>

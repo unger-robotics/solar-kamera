@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Vom ersten Messwert zur Tagesenergie</title><desc id="desc">Wie lässt sich die Messung überprüfen, bevor ein Adapter an die Kamera kommt? Technische Lerntafel 6 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    V2 • MESSPRAXIS    /    06 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Vom ersten Messwert zur Tagesenergie</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Wie lässt sich die Messung überprüfen, bevor ein Adapter an die Kamera kommt?</text>
+<rect x="30" y="170" width="909" height="489" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="918" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Eigene Prüfkriterien</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Nullpunkt und Winkel</text>
+<rect x="49" y="247" width="297" height="50" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="64" y="280.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="start">Lage</text>
+<rect x="349" y="247" width="243" height="50" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="472" y="280.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">Sollwert</text>
+<rect x="595" y="247" width="320" height="50" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="756.5" y="280.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">Prüfkriterium</text>
+<rect x="49" y="300" width="297" height="50" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="64" y="333.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Waagerecht</text>
+<rect x="349" y="300" width="243" height="50" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="472" y="333.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">0°</text>
+<rect x="595" y="300" width="320" height="50" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="756.5" y="333.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">Nullfehler erfassen</text>
+<rect x="49" y="353" width="297" height="50" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="64" y="386.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Rastpositionen</text>
+<rect x="349" y="353" width="243" height="50" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="472" y="386.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">30° bis 70°</text>
+<rect x="595" y="353" width="320" height="50" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="756.5" y="386.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">Fehler höchstens 2°</text>
+<rect x="49" y="406" width="297" height="50" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="64" y="439.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Rückkehr</text>
+<rect x="349" y="406" width="243" height="50" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="472" y="439.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">50°</text>
+<rect x="595" y="406" width="320" height="50" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="756.5" y="439.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">3 Wiederholungen</text>
+<text x="58" y="503" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Am Rahmen mit dem digitalen Neigungsmesser gegenprüfen. Nach jeder</text>
+<text x="58" y="535" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Bewegung ausschwingen lassen und 20 Werte mitteln.</text>
+<rect x="49" y="589" width="870" height="51" rx="10" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="484" y="622.09" fill="#09264D" font-size="23" font-weight="700" text-anchor="middle">Versuchsziel bei 50° • Alle drei Werte liegen zwischen 48° und 52°.</text>
+<rect x="963" y="170" width="927" height="489" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1001" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1001" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Idealwerte</text>
+<text x="1043" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Elektrische Referenzmessung</text>
+<path d="M939,207 L963,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="963" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="982" y="247" width="309" height="48" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="997" y="279.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="start">Messgröße</text>
+<rect x="1294" y="247" width="351" height="48" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1471" y="279.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">Berechnung</text>
+<rect x="1648" y="247" width="217" height="48" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1758" y="279.63" fill="#FFFFFF" font-size="23" font-weight="700" text-anchor="middle">Erwartung</text>
+<rect x="982" y="298" width="309" height="48" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="997" y="330.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Strom I</text>
+<rect x="1294" y="298" width="351" height="48" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1471" y="330.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">5 V / 10,02 Ω</text>
+<rect x="1648" y="298" width="217" height="48" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1758" y="330.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">0,499 A</text>
+<rect x="982" y="349" width="309" height="48" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="997" y="381.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Shuntspannung</text>
+<rect x="1294" y="349" width="351" height="48" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1471" y="381.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">I · 0,020 Ω</text>
+<rect x="1648" y="349" width="217" height="48" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1758" y="381.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">9,98 mV</text>
+<rect x="982" y="400" width="309" height="48" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="997" y="432.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Spannung an Last</text>
+<rect x="1294" y="400" width="351" height="48" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1471" y="432.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">I · 10 Ω</text>
+<rect x="1648" y="400" width="217" height="48" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1758" y="432.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">4,99 V</text>
+<rect x="982" y="451" width="309" height="48" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="997" y="483.63" fill="#09264D" font-size="23" font-weight="700" text-anchor="start">Leistung an Last</text>
+<rect x="1294" y="451" width="351" height="48" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1471" y="483.63" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">U · I</text>
+<rect x="1648" y="451" width="217" height="48" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1758" y="483.63" fill="#076D75" font-size="23" font-weight="700" text-anchor="middle">2,49 W</text>
+<text x="990" y="545" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Spannungen mit dem Fluke 175 parallel messen. Widerstandstoleranz und</text>
+<text x="990" y="576" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Leitungsverluste berücksichtigen.</text>
+<rect x="982" y="599" width="889" height="44" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1426.5" y="628.26" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">Lastwiderstand wird heiß. Auf eine geeignete Unterlage legen.</text>
+<rect x="30" y="679" width="920" height="337" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="717" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="726" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="929" y="725" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q1–3</text>
+<text x="110" y="727" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Vom Labor zur Kamera</text>
+<text x="55" y="787" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Erst Typenschild, Stecker, Belegung und zulässige Spannung prüfen. Die</text>
+<text x="55" y="820" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Quellen nennen je nach Panel 5 V oder 6 V.</text>
+<text x="55" y="876" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Nur mit geprüftem Zwischenadapter messen. Alle nötigen Kontakte und</text>
+<text x="55" y="907" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Dichtungen erhalten. Ohne Freigabe am Prüflastaufbau bleiben.</text>
+<rect x="48" y="956" width="884" height="43" rx="10" fill="#FCE4E7" stroke="none" stroke-width="0"/>
+<text x="490" y="985.09" fill="#9D1631" font-size="23" font-weight="700" text-anchor="middle">Gemessen wird die Eingangsleistung der Kamera, keine Akkuleistung.</text>
+<rect x="974" y="679" width="916" height="337" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1012" cy="717" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1012" y="726" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">4</text>
+<text x="1869" y="725" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Beispiel</text>
+<text x="1054" y="727" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Leistung über die Zeit aufsummieren</text>
+<path d="M950,716 L974,716" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="974" cy="716" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="994" y="756" width="875" height="92" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1431" y="794" fill="#09264D" font-size="30" font-weight="700" text-anchor="middle">P = U · I             E = Σ (P · Δt) / 3.600</text>
+<text x="1431" y="830" fill="#175582" font-size="22" font-weight="400" text-anchor="middle">Volt × Ampere = Watt  ·  Zeit in Sekunden  ·  Energie in Wattstunden</text>
+<text x="1003" y="891" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Beispiel für 30 min bei konstanter Leistung von 2,49 W</text>
+<text x="1432" y="948" fill="#076D75" font-size="32" font-weight="700" text-anchor="middle">2,49 W × 0,5 h = 1,245 Wh</text>
+<text x="1432" y="989" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">Messintervall 1 s. Ausfälle markieren und keine Lücken überbrücken.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q1–3, Q11–13  ·  Rechenbeispiel zur Schaltung auf Blatt 05  ·  Sollwerte ohne Mess- und Bauteiltoleranzen, keine realen Messdaten.</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Entwurf für den Tischversuch   ·   22.12.2026</text>
+</g>
+</svg>

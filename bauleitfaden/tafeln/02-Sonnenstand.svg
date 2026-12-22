@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" role="img" aria-labelledby="tit desc" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%;max-width:177.7778vh;max-height:100vh;margin:auto">
+ <title id="tit">Vier Winkel für die manuelle Einstellung</title><desc id="desc">Welche Neigung passt zum Sonnenstand bei 51° N? Technische Lerntafel 2 von 10. IMOU AOV PT, Standort bei 51° N.</desc>
+ <defs><linearGradient id="case" x1="0%" y1="0%" x2="95%" y2="100%"><stop stop-color="#f8feff"/><stop offset="1" stop-color="#92c4d9"/></linearGradient>
+ <linearGradient id="pv" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#245b93"/><stop offset="1" stop-color="#0B325E"/></linearGradient></defs>
+ <g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FCFEFF" stroke="none" stroke-width="0"/>
+<text x="960" y="36" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">IMOU AOV PT    ·    STANDORT UND NEIGUNG    /    02 von 10</text>
+<text x="960" y="96" fill="#09264D" font-size="56" font-weight="700" text-anchor="middle">Vier Winkel für die manuelle Einstellung</text>
+<text x="960" y="142" fill="#09264D" font-size="31" font-weight="700" text-anchor="middle">Welche Neigung passt zum Sonnenstand bei 51° N?</text>
+<rect x="30" y="170" width="1105" height="528" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">1</text>
+<text x="1114" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Süden links  ·  Norden rechts</text>
+<text x="110" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Seitenansicht von Osten</text>
+<rect x="48" y="246" width="349" height="430" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="222" y="285" fill="#09264D" font-size="28" font-weight="700" text-anchor="middle">Sommer</text>
+<text x="222" y="318" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">21. Juni</text>
+<path d="M107.32,377.431 L113.44,377.431" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M104.33,388.591 L109.63,391.651" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M96.16,396.761 L99.22,402.061" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M85,399.751 L85,405.871" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M73.84,396.761 L70.78,402.061" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M65.67,388.591 L60.37,391.651" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M62.68,377.431 L56.56,377.431" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M65.67,366.271 L60.37,363.211" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M73.84,358.101 L70.78,352.801" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M85,355.111 L85,348.991" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M96.16,358.101 L99.22,352.801" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M104.33,366.271 L109.63,363.211" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="85" cy="377.431" r="18" fill="#FFCE53" stroke="#C6820E" stroke-width="3"/>
+<circle cx="79.96" cy="372.391" r="5.76" fill="#FFE79A" stroke="none" stroke-width="0"/>
+<path d="M181.918,400.044 L237.697,505.84" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M241.615,513.27 231.749,506.439 241.553,501.27 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.013,370.544 L288.793,476.34" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M292.711,483.77 282.845,476.939 292.648,471.77 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69,580 L375,580" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M238,580 A64 64 0 0 0 229.426,548" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(174 580) rotate(-30)">
+<rect x="0" y="-7.5" width="190" height="15" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-20.25" width="181" height="12.15" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M27.111,-19.5 L27.111,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M47.222,-19.5 L47.222,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M67.333,-19.5 L67.333,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M87.444,-19.5 L87.444,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M107.556,-19.5 L107.556,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M127.667,-19.5 L127.667,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M147.778,-19.5 L147.778,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M167.889,-19.5 L167.889,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="174" cy="580" r="10.5" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="174" cy="580" r="4.5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="274" y="564" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">30°</text>
+<text x="222" y="622" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">Sonnenhöhe 62,4°</text>
+<text x="222" y="655" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">Ideal mittags 27,6°</text>
+<rect x="407" y="246" width="349" height="430" rx="12" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="581" y="285" fill="#09264D" font-size="28" font-weight="700" text-anchor="middle">Übergang</text>
+<text x="581" y="318" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">März und September</text>
+<path d="M466.32,471.598 L472.44,471.598" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M463.33,482.758 L468.63,485.818" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M455.16,490.927 L458.22,496.227" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M444,493.918 L444,500.038" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M432.84,490.927 L429.78,496.227" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M424.67,482.758 L419.37,485.818" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M421.68,471.598 L415.56,471.598" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M424.67,460.438 L419.37,457.378" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M432.84,452.268 L429.78,446.968" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M444,449.278 L444,443.158" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M455.16,452.268 L458.22,446.968" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M463.33,460.438 L468.63,457.378" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="444" cy="471.598" r="18" fill="#FFCE53" stroke="#C6820E" stroke-width="3"/>
+<circle cx="438.96" cy="466.558" r="5.76" fill="#FFE79A" stroke="none" stroke-width="0"/>
+<path d="M473.034,415.046 L566.243,489.988" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M572.79,495.251 561.022,492.901 567.967,484.263 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510.959,369.85 L604.168,444.791" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M610.714,450.055 598.947,447.704 605.891,439.067 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M428,580 L734,580" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M597,580 A64 64 0 0 0 574.138,530.973" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(533 580) rotate(-50)">
+<rect x="0" y="-7.5" width="190" height="15" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-20.25" width="181" height="12.15" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M27.111,-19.5 L27.111,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M47.222,-19.5 L47.222,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M67.333,-19.5 L67.333,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M87.444,-19.5 L87.444,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M107.556,-19.5 L107.556,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M127.667,-19.5 L127.667,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M147.778,-19.5 L147.778,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M167.889,-19.5 L167.889,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="533" cy="580" r="10.5" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="533" cy="580" r="4.5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="633" y="564" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">50°</text>
+<text x="581" y="622" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">Sonnenhöhe 39,0°</text>
+<text x="581" y="655" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">Ideal mittags 51,0°</text>
+<rect x="766" y="246" width="349" height="430" rx="12" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="940" y="285" fill="#09264D" font-size="28" font-weight="700" text-anchor="middle">Winter</text>
+<text x="940" y="318" fill="#09264D" font-size="22" font-weight="400" text-anchor="middle">21. Dezember</text>
+<path d="M825.32,547 L831.44,547" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M822.33,558.16 L827.63,561.22" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M814.16,566.33 L817.22,571.63" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M803,569.32 L803,575.44" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M791.84,566.33 L788.78,571.63" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M783.67,558.16 L778.37,561.22" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M780.68,547 L774.56,547" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M783.67,535.84 L778.37,532.78" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M791.84,527.67 L788.78,522.37" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M803,524.68 L803,518.56" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M814.16,527.67 L817.22,522.37" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M822.33,535.84 L827.63,532.78" stroke="#DE8C10" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="803" cy="547" r="18" fill="#FFCE53" stroke="#C6820E" stroke-width="3"/>
+<circle cx="797.96" cy="541.96" r="5.76" fill="#FFE79A" stroke="none" stroke-width="0"/>
+<path d="M785,456.442 L891.887,485.884" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M899.986,488.115 888.252,490.63 891.195,479.946 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M796.761,398.682 L912.066,430.442" stroke="#D88809" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M920.165,432.673 908.431,435.189 911.374,424.504 Z" fill="#D88809" stroke="#D88809" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M787,580 L1093,580" stroke="#175582" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M956,580 A64 64 0 0 0 913.889,519.86" fill="none" stroke="#076D75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(892 580) rotate(-70)">
+<rect x="0" y="-7.5" width="190" height="15" rx="5" fill="url(#case)" stroke="#09264D" stroke-width="3"/>
+<rect x="7" y="-20.25" width="181" height="12.15" rx="2" fill="url(#pv)" stroke="#09264D" stroke-width="2.5"/>
+<path d="M27.111,-19.5 L27.111,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M47.222,-19.5 L47.222,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M67.333,-19.5 L67.333,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M87.444,-19.5 L87.444,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M107.556,-19.5 L107.556,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M127.667,-19.5 L127.667,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M147.778,-19.5 L147.778,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+<path d="M167.889,-19.5 L167.889,-8.7" stroke="#BCEBFA" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</g>
+<circle cx="892" cy="580" r="10.5" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<circle cx="892" cy="580" r="4.5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="992" y="564" fill="#076D75" font-size="25" font-weight="700" text-anchor="middle">70°</text>
+<text x="940" y="622" fill="#09264D" font-size="23" font-weight="400" text-anchor="middle">Sonnenhöhe 15,6°</text>
+<text x="940" y="655" fill="#175582" font-size="22" font-weight="700" text-anchor="middle">Ideal mittags 74,4°</text>
+<rect x="1159" y="170" width="731" height="528" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="1197" cy="208" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1197" y="217" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">2</text>
+<text x="1869" y="216" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Vorschlag</text>
+<text x="1239" y="218" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Einstellplan</text>
+<path d="M1135,207 L1159,207" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="1159" cy="207" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<rect x="1178" y="247" width="217" height="51" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1193" y="281.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="start">Ab</text>
+<rect x="1398" y="247" width="277" height="51" rx="5" fill="#175582" stroke="none" stroke-width="0"/>
+<text x="1538" y="281.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="middle">Zeitraum</text>
+<rect x="1678" y="247" width="171" height="51" rx="5" fill="#076D75" stroke="none" stroke-width="0"/>
+<text x="1765" y="281.44" fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="middle">Neigung</text>
+<rect x="1178" y="301" width="217" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1193" y="335.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">1. März</text>
+<rect x="1398" y="301" width="277" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1538" y="335.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">Frühling</text>
+<rect x="1678" y="301" width="171" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1765" y="335.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">50°</text>
+<rect x="1178" y="355" width="217" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1193" y="389.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">1. Mai</text>
+<rect x="1398" y="355" width="277" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1538" y="389.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">Sommer</text>
+<rect x="1678" y="355" width="171" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1765" y="389.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">30°</text>
+<rect x="1178" y="409" width="217" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1193" y="443.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">1. September</text>
+<rect x="1398" y="409" width="277" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1538" y="443.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">Herbst</text>
+<rect x="1678" y="409" width="171" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1765" y="443.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">50°</text>
+<rect x="1178" y="463" width="217" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1193" y="497.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">1. November</text>
+<rect x="1398" y="463" width="277" height="51" rx="5" fill="#F2FAFF" stroke="none" stroke-width="0"/>
+<text x="1538" y="497.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">Winter</text>
+<rect x="1678" y="463" width="171" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1765" y="497.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">70°</text>
+<rect x="1178" y="517" width="217" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1193" y="551.44" fill="#09264D" font-size="24" font-weight="700" text-anchor="start">Alternativ</text>
+<rect x="1398" y="517" width="277" height="51" rx="5" fill="#E0F2FC" stroke="none" stroke-width="0"/>
+<text x="1538" y="551.44" fill="#09264D" font-size="24" font-weight="400" text-anchor="middle">ganzjährig</text>
+<rect x="1678" y="517" width="171" height="51" rx="5" fill="#D9F3EE" stroke="none" stroke-width="0"/>
+<text x="1765" y="551.44" fill="#076D75" font-size="24" font-weight="700" text-anchor="middle">55°</text>
+<text x="1186" y="613" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">Die Winkel gelten zur Waagerechten. Der Jahresertrag hängt</text>
+<text x="1186" y="644" fill="#09264D" font-size="24" font-weight="400" text-anchor="start">zusätzlich von Bewölkung, Schatten und Ladezustand ab.</text>
+<rect x="30" y="720" width="901" height="296" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="68" cy="758" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="68" y="767" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<text x="910" y="766" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Q1, Q7</text>
+<text x="110" y="768" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Den Standort prüfen</text>
+<circle cx="163" cy="889" r="79" fill="#E0F2FC" stroke="#389AC0" stroke-width="2"/>
+<text x="163" y="834" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">N</text>
+<text x="225" y="896" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">O</text>
+<text x="163" y="958" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">S</text>
+<text x="101" y="896" fill="#09264D" font-size="20" font-weight="700" text-anchor="middle">W</text>
+<path d="M163,847 L163,918.7" stroke="#D31536" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M163,932 154.226,915.147 171.774,915.147 Z" fill="#D31536" stroke="#D31536" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="163" cy="889" r="8" fill="#FFFFFF" stroke="#09264D" stroke-width="3"/>
+<text x="276" y="827" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Die aktive Fläche nach Süden ausrichten, etwa 180°</text>
+<text x="276" y="859" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">geografisch. Abstand zu Stahl und Magneten halten.</text>
+<text x="276" y="939" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Bei einem 4-m-Kabel kann das Panel abseits der</text>
+<text x="276" y="971" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Kamera einen schattenfreien Platz bekommen.</text>
+<rect x="955" y="720" width="935" height="296" rx="16" fill="#FFFFFF" stroke="#389AC0" stroke-width="2"/>
+<circle cx="993" cy="758" r="26" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="993" y="767" fill="#FFFFFF" font-size="26" font-weight="700" text-anchor="middle">4</text>
+<text x="1869" y="766" fill="#175582" font-size="20" font-weight="700" text-anchor="end">Rechenbeispiel</text>
+<text x="1035" y="768" fill="#09264D" font-size="32" font-weight="700" text-anchor="start">Was bewirken einige Grad Abweichung?</text>
+<path d="M931,757 L955,757" stroke="#D31536" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="955" cy="757" r="6" fill="#D31536" stroke="none" stroke-width="0"/>
+<text x="1422" y="839" fill="#175582" font-size="38" font-weight="700" text-anchor="middle">90° − 15,6° = 74,4°</text>
+<text x="980" y="884" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Am 21. Dezember weichen 70° mittags nur um 4,4° vom senkrechten</text>
+<text x="980" y="917" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">Lichteinfall ab. Der direkte Anteil erreicht rechnerisch cos(4,4°) ≈ 99,7 % des</text>
+<text x="980" y="950" fill="#09264D" font-size="25" font-weight="400" text-anchor="start">momentanen Maximums.</text>
+<rect x="975" y="962" width="895" height="40" rx="10" fill="#FFF0D1" stroke="none" stroke-width="0"/>
+<text x="1422.5" y="989.26" fill="#09264D" font-size="22" font-weight="700" text-anchor="middle">Der Wert gilt für direkte Sonne zu diesem Zeitpunkt.</text>
+<path d="M32,1034 L1888,1034" stroke="#B4D3E5" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="34" y="1063" fill="#405F76" font-size="19" font-weight="400" text-anchor="start">Grundlagen   Q1, Q7–9  ·  Standort bei 51° N  ·  Mittagswerte gerundet  ·  Winkelplan als eigener Entwurf</text>
+<text x="1885" y="1063" fill="#175582" font-size="18.5" font-weight="700" text-anchor="end">Montagehilfe   ·   22.12.2026</text>
+</g>
+</svg>
